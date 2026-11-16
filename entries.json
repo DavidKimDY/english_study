@@ -579,6 +579,806 @@
       "example_en": "In this case, the technology can substitute for human cognition.",
       "example_ko": "이번에는 기술이 인간의 인지 자체를 대신할 수 있습니다.",
       "asked_at": "2026-11-05"
+    },
+    {
+      "type": "phrase",
+      "query": "side plot",
+      "meaning": "곁가지 이야기, 서브플롯",
+      "nuance": "소설·영화에서 주된 줄거리(main plot) 옆에서 따로 진행되는 부차적인 이야기. one of the side plots to ~ = ~의 곁가지 이야기 중 하나. subplot과 같은 뜻.",
+      "memorization_tip": "side(옆) + plot(줄거리) → 옆길로 새는 줄거리. side dish(반찬)처럼 '곁들이는' 이야기.",
+      "example_en": "In one of the side plots to The Lord of the Rings, two of the Hobbits attempt to rouse Treebeard—a wise but ponderous sentient tree—to defend his forest from an army that is cutting it down.",
+      "example_ko": "『반지의 제왕』의 곁가지 이야기 중 하나에서, 호빗 두 명은 지혜롭지만 굼뜬, 생각하는 나무 트리비어드를 깨워 자기 숲을 베어 내는 군대로부터 숲을 지키게 하려 합니다.",
+      "asked_at": "2026-11-16"
+    },
+    {
+      "type": "word",
+      "query": "rouse",
+      "meaning": "깨우다, (행동하도록) 분발시키다",
+      "nuance": "잠에서 깨우는 것뿐 아니라, 무기력하거나 느린 사람·집단을 '들고일어나게' 만든다는 뜻이 강함. rouse A to do = A를 일깨워 ~하게 하다. arouse(감정을 불러일으키다)와 구분.",
+      "memorization_tip": "rouse ≈ 'raise'의 느낌 — 누워 있는 걸 일으켜 세우다. 트리비어드를 흔들어 깨우는 장면으로 기억.",
+      "example_en": "In one of the side plots to The Lord of the Rings, two of the Hobbits attempt to rouse Treebeard—a wise but ponderous sentient tree—to defend his forest from an army that is cutting it down.",
+      "example_ko": "『반지의 제왕』의 곁가지 이야기 중 하나에서, 호빗 두 명은 지혜롭지만 굼뜬, 생각하는 나무 트리비어드를 깨워 자기 숲을 베어 내는 군대로부터 숲을 지키게 하려 합니다.",
+      "asked_at": "2026-11-16"
+    },
+    {
+      "type": "word",
+      "query": "ponderous",
+      "meaning": "굼뜬, 느릿느릿 둔중한",
+      "nuance": "무겁고 커서 움직임이 느리고 둔한. 사람·동작뿐 아니라 문체·조직이 '지루하게 무겁다'는 비판에도 씀(a ponderous bureaucracy). 트리비어드처럼 지혜롭지만 느린 존재에 딱 맞는 단어.",
+      "memorization_tip": "ponder(곰곰이 생각하다)와 같은 뿌리 pond-(무게, pound) → 무게가 있어 느린.",
+      "example_en": "In one of the side plots to The Lord of the Rings, two of the Hobbits attempt to rouse Treebeard—a wise but ponderous sentient tree—to defend his forest from an army that is cutting it down.",
+      "example_ko": "『반지의 제왕』의 곁가지 이야기 중 하나에서, 호빗 두 명은 지혜롭지만 굼뜬, 생각하는 나무 트리비어드를 깨워 자기 숲을 베어 내는 군대로부터 숲을 지키게 하려 합니다.",
+      "asked_at": "2026-11-16"
+    },
+    {
+      "type": "word",
+      "query": "sentient",
+      "meaning": "지각력 있는, 감정·의식을 가진",
+      "nuance": "느끼고 지각할 수 있는 능력이 있는. 동물 권리, SF, AI 의식 논쟁에서 자주 나옴(sentient beings, sentient AI). intelligent(지능 있는)와 달리 '느끼는 존재'라는 점에 초점.",
+      "memorization_tip": "sense(감각)·sentiment(감정)와 같은 뿌리 sent- → 감각을 느끼는.",
+      "example_en": "In one of the side plots to The Lord of the Rings, two of the Hobbits attempt to rouse Treebeard—a wise but ponderous sentient tree—to defend his forest from an army that is cutting it down.",
+      "example_ko": "『반지의 제왕』의 곁가지 이야기 중 하나에서, 호빗 두 명은 지혜롭지만 굼뜬, 생각하는 나무 트리비어드를 깨워 자기 숲을 베어 내는 군대로부터 숲을 지키게 하려 합니다.",
+      "asked_at": "2026-11-16"
+    },
+    {
+      "type": "phrase",
+      "query": "political institutions",
+      "meaning": "정치 제도, 정치 기관",
+      "nuance": "의회·정부·법원·정당·선거 제도처럼 정치가 작동하는 공식적인 틀 전체. institution은 '기관'(건물·조직)과 '제도'(관행·규칙)를 함께 뜻함.",
+      "memorization_tip": "institute(세우다) → 사회가 '세워 둔' 구조물 = 제도.",
+      "example_en": "The intersection of AI and our political institutions feels a bit like the Hobbits and Treebeard.",
+      "example_ko": "AI와 우리 정치 제도가 만나는 지점은 호빗과 트리비어드의 관계와 조금 닮았습니다.",
+      "asked_at": "2026-11-16"
+    },
+    {
+      "type": "word",
+      "query": "coherent",
+      "meaning": "앞뒤가 맞는, 일관성 있는, 논리 정연한",
+      "nuance": "말·글·코드·계획이 조각조각이 아니라 하나로 잘 연결되어 이해가 되는. barely coherent = 겨우 말이 되는. 반대말 incoherent(횡설수설하는).",
+      "memorization_tip": "co(함께) + here(붙다, adhere와 같은 뿌리) → 서로 잘 붙어 있는 = 일관된.",
+      "example_en": "AI is advancing at a lightning pace—in only four years, AI models have gone from barely being able to write a coherent line of code to writing most of the code at major AI companies.",
+      "example_ko": "AI는 번개 같은 속도로 발전하고 있습니다. 불과 4년 만에 AI 모델은 앞뒤가 맞는 코드 한 줄도 겨우 쓰던 수준에서 주요 AI 기업 코드의 대부분을 쓰는 수준이 되었습니다.",
+      "asked_at": "2026-11-16"
+    },
+    {
+      "type": "word",
+      "query": "gains",
+      "meaning": "발전, 향상, 이득",
+      "nuance": "명사 gain의 복수형으로 '늘어난 것, 향상된 부분'. make gains in ~ = ~에서 진전을 이루다. 경제·성과·체력 등 수치로 나아진 것을 말할 때 자주 씀(productivity gains).",
+      "memorization_tip": "gain(얻다) → 얻어서 '늘어난 몫'. 반대는 losses.",
+      "example_en": "Similar gains have been made in biology, physics, math, finance, law, translation, and many other fields.",
+      "example_ko": "생물학, 물리학, 수학, 금융, 법, 번역을 비롯한 많은 분야에서도 비슷한 발전이 있었습니다.",
+      "asked_at": "2026-11-16"
+    },
+    {
+      "type": "phrase",
+      "query": "cognitive capabilities",
+      "meaning": "인지 능력",
+      "nuance": "추론·기억·이해·문제 해결 같은 정신적 능력 전반. AI 논의에서 모델이 얼마나 '생각하는 일'을 잘하는지 말할 때 쓰는 격식 있는 표현. general cognitive capabilities = 범용 인지 능력.",
+      "memorization_tip": "cognitive(인지의, 지난번 cognition과 세트) + capabilities(할 수 있는 능력들, capable의 명사형).",
+      "example_en": "AI’s scaling laws, which predict an exponential increase in general cognitive capabilities with increasing computing power, now have over a decade of empirical evidence behind them.",
+      "example_ko": "컴퓨팅 파워가 늘수록 일반 인지 능력이 기하급수적으로 증가한다고 예측하는 AI의 스케일링 법칙은 이제 10년이 넘는 경험적 증거를 갖추고 있습니다.",
+      "asked_at": "2026-11-16"
+    },
+    {
+      "type": "word",
+      "query": "empirical",
+      "meaning": "경험적인, 실증적인",
+      "nuance": "이론·추측이 아니라 관찰과 실험 데이터에 근거한. empirical evidence = 실증적 증거. 반대는 theoretical(이론적인).",
+      "memorization_tip": "empiric = 경험에 의존하는 사람(그리스어 empeiria, 경험). '실제로 해 봐서 안다'.",
+      "example_en": "AI’s scaling laws, which predict an exponential increase in general cognitive capabilities with increasing computing power, now have over a decade of empirical evidence behind them.",
+      "example_ko": "컴퓨팅 파워가 늘수록 일반 인지 능력이 기하급수적으로 증가한다고 예측하는 AI의 스케일링 법칙은 이제 10년이 넘는 경험적 증거를 갖추고 있습니다.",
+      "asked_at": "2026-11-16"
+    },
+    {
+      "type": "phrase",
+      "query": "by contrast",
+      "meaning": "반면에, 대조적으로",
+      "nuance": "앞 내용과 뚜렷이 다른 점을 보여 줄 때 문장 앞에 쓰는 연결어. In contrast와 거의 같음. 앞 문단(AI는 빠르다) ↔ 이 문장(정책은 느리다)처럼 대비 구조를 만들어 줌.",
+      "memorization_tip": "contrast(대비) — 흑백 사진의 '콘트라스트'처럼 차이를 선명하게.",
+      "example_en": "By contrast, policy—and especially legislation—moves very slowly.",
+      "example_ko": "반면 정책, 특히 입법은 매우 느리게 움직입니다.",
+      "asked_at": "2026-11-16"
+    },
+    {
+      "type": "word",
+      "query": "legislation",
+      "meaning": "입법, 법률(법안)",
+      "nuance": "법을 만드는 행위, 또는 만들어진 법률 전체를 가리키는 불가산 명사. pass legislation = 법을 통과시키다. law보다 '의회가 만든 법'이라는 제도적 뉘앙스.",
+      "memorization_tip": "legis(법, legal과 같은 뿌리) + lation(가져옴) → 법을 가져오는 일.",
+      "example_en": "By contrast, policy—and especially legislation—moves very slowly.",
+      "example_ko": "반면 정책, 특히 입법은 매우 느리게 움직입니다.",
+      "asked_at": "2026-11-16"
+    },
+    {
+      "type": "word",
+      "query": "grave",
+      "meaning": "막중한, 심각한, 중대한",
+      "nuance": "형용사 grave는 '무덤'이 아니라 '무겁고 심각한'. grave danger, grave concern, grave powers처럼 결과가 매우 무거울 수 있는 것에 씀. serious보다 더 무겁고 격식 있음.",
+      "memorization_tip": "gravity(중력)와 같은 뿌리 → '무게'가 있는 = 중대한.",
+      "example_en": "Often this is for good reasons: governments have grave powers, and it’s usually for the best that they aren’t used too hastily.",
+      "example_ko": "대개는 그럴 만한 이유가 있습니다. 정부는 막중한 권력을 갖고 있고, 그 권력이 너무 성급하게 쓰이지 않는 편이 보통은 최선이니까요.",
+      "asked_at": "2026-11-16"
+    },
+    {
+      "type": "word",
+      "query": "hastily",
+      "meaning": "성급하게, 서둘러",
+      "nuance": "충분히 생각하지 않고 급하게. 대개 부정적 뉘앙스(서둘러서 실수할 위험). 형용사 hasty, 명사 haste — Haste makes waste(급할수록 돌아가라).",
+      "memorization_tip": "haste(서두름) + -ily. 'Haste makes waste' 속담과 함께 기억.",
+      "example_en": "Often this is for good reasons: governments have grave powers, and it’s usually for the best that they aren’t used too hastily.",
+      "example_ko": "대개는 그럴 만한 이유가 있습니다. 정부는 막중한 권력을 갖고 있고, 그 권력이 너무 성급하게 쓰이지 않는 편이 보통은 최선이니까요.",
+      "asked_at": "2026-11-16"
+    },
+    {
+      "type": "word",
+      "query": "nevertheless",
+      "meaning": "그럼에도 불구하고",
+      "nuance": "앞에서 말한 사실에도 불구하고 뒤의 내용이 여전히 참이라는 것. however보다 '그래도 여전히'의 양보 의미가 강함. 문장 중간에 끼워 넣어도 자연스러움(is nevertheless very painful).",
+      "memorization_tip": "never + the + less → '조금도 덜하지 않다' = 그래도 여전히.",
+      "example_en": "But the mismatch in timescale is nevertheless very painful: in the several years that it can take Congress to act, AI can go from an amusing toy to the full country of geniuses.",
+      "example_ko": "그럼에도 시간 척도의 불일치는 매우 고통스럽습니다. 의회가 행동하는 데 걸릴 수 있는 몇 년 사이에, AI는 재미있는 장난감에서 완전한 천재들의 나라로 바뀔 수 있습니다.",
+      "asked_at": "2026-11-16"
+    },
+    {
+      "type": "word",
+      "query": "Congress",
+      "meaning": "(미국) 의회",
+      "nuance": "미국의 입법부로 상원(Senate)과 하원(House of Representatives)을 합친 것. 고유명사처럼 대문자로 쓰고 관사 없이 씀. 영국은 Parliament, 한국 국회는 National Assembly.",
+      "memorization_tip": "con(함께) + gress(가다, progress와 같은 뿌리) → 함께 모이는 곳.",
+      "example_en": "But the mismatch in timescale is nevertheless very painful: in the several years that it can take Congress to act, AI can go from an amusing toy to the full country of geniuses.",
+      "example_ko": "그럼에도 시간 척도의 불일치는 매우 고통스럽습니다. 의회가 행동하는 데 걸릴 수 있는 몇 년 사이에, AI는 재미있는 장난감에서 완전한 천재들의 나라로 바뀔 수 있습니다.",
+      "asked_at": "2026-11-16"
+    },
+    {
+      "type": "word",
+      "query": "amusing",
+      "meaning": "재미있는, 즐거운",
+      "nuance": "웃음이나 가벼운 즐거움을 주는. funny보다 점잖고, 여기서는 '재미는 있지만 대단치 않은'이라는 살짝 낮춰 보는 뉘앙스(an amusing toy).",
+      "memorization_tip": "amuse(즐겁게 하다) + -ing → 즐겁게 해 주는. amusement park(놀이공원).",
+      "example_en": "But the mismatch in timescale is nevertheless very painful: in the several years that it can take Congress to act, AI can go from an amusing toy to the full country of geniuses.",
+      "example_ko": "그럼에도 시간 척도의 불일치는 매우 고통스럽습니다. 의회가 행동하는 데 걸릴 수 있는 몇 년 사이에, AI는 재미있는 장난감에서 완전한 천재들의 나라로 바뀔 수 있습니다.",
+      "asked_at": "2026-11-16"
+    },
+    {
+      "type": "word",
+      "query": "responsibly",
+      "meaning": "책임감 있게",
+      "nuance": "결과를 생각하며 신중하고 책임 있게. handle it responsibly = 그것을 책임감 있게 다루다. AI·환경·음주 등 '조심해서 다뤄야 하는 것'과 자주 짝을 이룸(drink responsibly).",
+      "memorization_tip": "response(응답) + able → '응답할 수 있는' = 결과에 대답할 수 있는 = 책임 있는.",
+      "example_en": "Over the last few years since AI has become a major commercial technology, those of us who wanted to handle it responsibly have faced a dilemma.",
+      "example_ko": "AI가 주요 상업 기술이 된 지난 몇 년 동안, AI를 책임감 있게 다루고 싶었던 우리 같은 사람들은 딜레마에 부딪혔습니다.",
+      "asked_at": "2026-11-16"
+    },
+    {
+      "type": "word",
+      "query": "reshape",
+      "meaning": "근본적으로 바꾸다, 재편하다",
+      "nuance": "모양을 다시 만들다 → 구조·판도 자체를 바꾸다. change보다 '틀을 새로 짠다'는 뉘앙스가 강함. reshape the landscape/industry/geopolitics.",
+      "memorization_tip": "re(다시) + shape(모양) → 모양을 다시 빚다.",
+      "example_en": "We could see clearly where the exponential was going: we strongly suspected that within a few years AI would be one of the rare technologies that fundamentally reshapes the entire policy landscape, in the same way that nuclear weapons reshaped geopolitics and the industrial revolution fundamentally reshaped every economic and social issue.",
+      "example_ko": "우리는 기하급수적 곡선이 어디로 향하는지 분명히 볼 수 있었습니다. 핵무기가 지정학을 바꾸고 산업혁명이 모든 경제·사회 문제를 근본적으로 바꿨듯이, 몇 년 안에 AI가 정책 지형 전체를 근본적으로 바꾸는 드문 기술 중 하나가 되리라고 강하게 짐작했습니다.",
+      "asked_at": "2026-11-16"
+    },
+    {
+      "type": "word",
+      "query": "mundane",
+      "meaning": "평범한, 일상적인, 따분한",
+      "nuance": "특별할 것 없이 흔하고 일상적인. 대개 '지루하다'는 뉘앙스. mundane tasks(잡무). 여기서는 AI를 대수롭지 않은 기술로 봤다는 의미.",
+      "memorization_tip": "라틴어 mundus(세상) → '세속적인, 이 세상 흔한 것'. 특별하지 않은 일상.",
+      "example_en": "But to those looking only at what AI could do at the time, it looked like a much more mundane technology—similar perhaps to the latest consumer app or cryptocurrency.",
+      "example_ko": "하지만 당시 AI가 할 수 있는 것만 본 사람들에게는 훨씬 평범한 기술, 어쩌면 최신 소비자 앱이나 암호화폐와 비슷한 것으로 보였습니다.",
+      "asked_at": "2026-11-16"
+    },
+    {
+      "type": "phrase",
+      "query": "laissez faire",
+      "meaning": "자유방임(주의)",
+      "nuance": "프랑스어에서 온 말로 '하게 내버려 둬라'. 정부가 시장·산업에 개입하지 않는 태도. laissez-faire attitude/approach/economics. 발음 /ˌleseɪ ˈfer/.",
+      "memorization_tip": "laissez(내버려 둬라) + faire(하다) = let (them) do. '알아서 하게 둬'.",
+      "example_en": "It was hard to convince most policymakers and companies that anything other than a laissez faire attitude made sense.",
+      "example_ko": "대부분의 정책 입안자와 기업에게 자유방임 외의 태도가 타당하다고 설득하기는 어려웠습니다.",
+      "asked_at": "2026-11-16"
+    },
+    {
+      "type": "word",
+      "query": "optionality",
+      "meaning": "선택의 여지, 선택권(을 남겨 둠)",
+      "nuance": "나중에 여러 방향으로 움직일 수 있는 여지. preserve optionality = 지금 확정하지 않고 선택지를 열어 두다. 투자·전략·정책에서 쓰는 비즈니스 용어.",
+      "memorization_tip": "option(선택지) + -ality(성질) → 선택지가 남아 있는 상태.",
+      "example_en": "Given the limits imposed by this situation, many safety advocates (including Anthropic) have so far been focused on advocating for policy actions that preserve optionality, tee up a fast reaction in the future, or give the world better insight into what is coming down the pike – things like transparency legislation, export controls on chips, and data collection on AI’s labor effects.",
+      "example_ko": "이런 상황의 한계 때문에, (Anthropic을 포함한) 많은 안전 옹호자들은 지금까지 선택지를 보존하거나, 미래의 빠른 대응을 준비해 두거나, 앞으로 닥칠 일을 세상이 더 잘 내다보게 하는 정책을 주장하는 데 집중해 왔습니다. 투명성 법안, 칩 수출 통제, AI가 노동에 미치는 영향에 대한 데이터 수집 같은 것들입니다.",
+      "asked_at": "2026-11-16"
+    },
+    {
+      "type": "phrase",
+      "query": "tee up",
+      "meaning": "준비해 두다, (다음 일을) 세팅하다",
+      "nuance": "골프에서 공을 티(tee) 위에 올려 칠 준비를 하는 것에서 온 말. tee up A = A가 바로 실행될 수 있게 준비해 두다. 같은 문장의 coming down the pike(곧 다가올)도 함께 기억할 것.",
+      "memorization_tip": "골프공을 tee에 올려 두는 그림 → 이제 치기만 하면 되도록 준비 완료.",
+      "example_en": "Given the limits imposed by this situation, many safety advocates (including Anthropic) have so far been focused on advocating for policy actions that preserve optionality, tee up a fast reaction in the future, or give the world better insight into what is coming down the pike – things like transparency legislation, export controls on chips, and data collection on AI’s labor effects.",
+      "example_ko": "이런 상황의 한계 때문에, (Anthropic을 포함한) 많은 안전 옹호자들은 지금까지 선택지를 보존하거나, 미래의 빠른 대응을 준비해 두거나, 앞으로 닥칠 일을 세상이 더 잘 내다보게 하는 정책을 주장하는 데 집중해 왔습니다. 투명성 법안, 칩 수출 통제, AI가 노동에 미치는 영향에 대한 데이터 수집 같은 것들입니다.",
+      "asked_at": "2026-11-16"
+    },
+    {
+      "type": "word",
+      "query": "undeniable",
+      "meaning": "부인할 수 없는, 명백한",
+      "nuance": "누구도 아니라고 말할 수 없을 만큼 분명한. evidence/fact/truth와 자주 쓰임. become undeniable = (논란이 있던 것이) 이제 부정할 수 없게 되다.",
+      "memorization_tip": "un(아닌) + deny(부인하다) + able → 부인할 수 없는.",
+      "example_en": "In the last few months, however, the evidence of AI’s incredible power, as well as its risks, has become undeniable.",
+      "example_ko": "그러나 최근 몇 달 사이 AI의 엄청난 힘과 그 위험에 대한 증거는 부인할 수 없게 되었습니다.",
+      "asked_at": "2026-11-16"
+    },
+    {
+      "type": "word",
+      "query": "disruption",
+      "meaning": "혼란, 교란, (판을 흔드는) 붕괴",
+      "nuance": "정상적인 흐름이나 체계가 깨지고 흔들리는 것. 비즈니스에서는 기존 산업을 뒤엎는 '파괴적 혁신'(disruptive innovation)이라는 긍정적 의미로도 쓰지만, 여기서는 금융·안보가 흔들리는 부정적 의미.",
+      "memorization_tip": "dis(떨어져) + rupt(깨다, rupture·erupt와 같은 뿌리) → 깨져서 흩어짐.",
+      "example_en": "Perhaps the most emblematic example is Claude Mythos Preview and the discovery that frontier models pose very real risks to cybersecurity, creating the potential for disruption of the financial sector, critical infrastructure, and national security.",
+      "example_ko": "아마 가장 상징적인 예는 Claude Mythos Preview, 그리고 최첨단 모델이 사이버보안에 매우 실질적인 위험을 제기해 금융 부문, 핵심 기반시설, 국가 안보를 교란할 가능성이 있다는 사실의 발견일 것입니다.",
+      "asked_at": "2026-11-16"
+    },
+    {
+      "type": "word",
+      "query": "consequence",
+      "meaning": "중요성, 영향력 / 결과",
+      "nuance": "보통은 '결과'지만 of ~ consequence 형태로는 '중요성, 영향력'. of strategic consequence = 전략적으로 중대한. of no consequence = 아무 상관 없는, 사소한.",
+      "memorization_tip": "con(함께) + sequ(따라오다, sequence) → 뒤따라오는 것 = 결과 → 결과를 낳을 만큼 중요함.",
+      "example_en": "But its broader significance is that it proves beyond doubt that AI models are now tools of global and national strategic consequence.",
+      "example_ko": "하지만 더 넓은 의미는, AI 모델이 이제 세계적·국가적 전략에 영향을 미치는 도구라는 것을 의심의 여지 없이 증명했다는 데 있습니다.",
+      "asked_at": "2026-11-16"
+    },
+    {
+      "type": "word",
+      "query": "autonomy",
+      "meaning": "자율성",
+      "nuance": "스스로 판단하고 행동하는 능력·권리. AI 맥락에서는 사람 지시 없이 스스로 목표를 세우고 행동하는 능력(autonomy risks = AI가 스스로 위험하게 행동할 위험). 형용사 autonomous.",
+      "memorization_tip": "auto(스스로) + nomos(법) → 스스로 법을 정하는 = 자율.",
+      "example_en": "I believe that biological risks may soon follow, and that serious AI autonomy risks may not be far behind.",
+      "example_ko": "저는 생물학적 위험이 곧 뒤따를 수 있고, 심각한 AI 자율성 위험도 머지않았을 수 있다고 봅니다.",
+      "asked_at": "2026-11-16"
+    },
+    {
+      "type": "phrase",
+      "query": "may not be far behind",
+      "meaning": "머지않아 뒤따를 수 있다",
+      "nuance": "앞에 언급한 것 바로 뒤에 곧 올 수 있다는 경고성 표현. A may soon follow, and B may not be far behind = A가 곧 오고, B도 멀지 않았다. 위험·문제가 줄줄이 다가오는 느낌.",
+      "memorization_tip": "far behind(멀리 뒤처진)를 not으로 부정 → 바로 뒤에 붙어 온다.",
+      "example_en": "I believe that biological risks may soon follow, and that serious AI autonomy risks may not be far behind.",
+      "example_ko": "저는 생물학적 위험이 곧 뒤따를 수 있고, 심각한 AI 자율성 위험도 머지않았을 수 있다고 봅니다.",
+      "asked_at": "2026-11-16"
+    },
+    {
+      "type": "phrase",
+      "query": "may soon follow",
+      "meaning": "곧 뒤따를 수 있다",
+      "nuance": "앞에서 말한 일(사이버 위험) 다음 차례로 곧 일어날 수 있다는 예측. follow는 '따라오다' — 순서상 다음에 온다는 의미. may not be far behind와 짝으로 자주 쓰임.",
+      "memorization_tip": "follow = 줄 서서 다음 차례로 따라오기. 사이버 → 생물학 → 자율성 순서 그림.",
+      "example_en": "I believe that biological risks may soon follow, and that serious AI autonomy risks may not be far behind.",
+      "example_ko": "저는 생물학적 위험이 곧 뒤따를 수 있고, 심각한 AI 자율성 위험도 머지않았을 수 있다고 봅니다.",
+      "asked_at": "2026-11-16"
+    },
+    {
+      "type": "word",
+      "query": "collectively",
+      "meaning": "집단적으로, 함께, 다 같이",
+      "nuance": "개별이 아니라 하나의 집단으로서. globally and collectively = 전 세계가 함께. 책임·결정·노력을 '공동으로' 진다는 뉘앙스.",
+      "memorization_tip": "collect(모으다) + -ive + -ly → 모여서 한꺼번에.",
+      "example_en": "We now, globally and collectively, need to activate a slow and rickety policy apparatus to deal with risks and opportunities that are going to compound surprisingly quickly from here.",
+      "example_ko": "이제 우리는 전 세계적으로, 함께, 느리고 삐걱거리는 정책 기구를 가동해 앞으로 놀라울 만큼 빠르게 불어날 위험과 기회에 대처해야 합니다.",
+      "asked_at": "2026-11-16"
+    },
+    {
+      "type": "word",
+      "query": "rickety",
+      "meaning": "삐걱거리는, 금방이라도 무너질 듯한",
+      "nuance": "가구·다리·건물이 낡고 흔들려서 불안한. 비유적으로 제도·시스템이 허술하고 불안정함을 표현(a rickety system). 구어적이고 생생한 단어.",
+      "memorization_tip": "삐걱삐걱 흔들리는 의자 소리 'rick-rick'을 떠올리기.",
+      "example_en": "We now, globally and collectively, need to activate a slow and rickety policy apparatus to deal with risks and opportunities that are going to compound surprisingly quickly from here.",
+      "example_ko": "이제 우리는 전 세계적으로, 함께, 느리고 삐걱거리는 정책 기구를 가동해 앞으로 놀라울 만큼 빠르게 불어날 위험과 기회에 대처해야 합니다.",
+      "asked_at": "2026-11-16"
+    },
+    {
+      "type": "word",
+      "query": "apparatus",
+      "meaning": "기구, 장치, (조직) 체계",
+      "nuance": "원래는 실험 장비 같은 '장치'. 비유적으로 정부·정책·관료 조직처럼 어떤 기능을 수행하는 복잡한 체계(policy apparatus, state apparatus). 복수도 apparatus(또는 apparatuses).",
+      "memorization_tip": "ad(~에) + parare(준비하다, prepare와 같은 뿌리) → 무언가를 위해 준비된 장치.",
+      "example_en": "We now, globally and collectively, need to activate a slow and rickety policy apparatus to deal with risks and opportunities that are going to compound surprisingly quickly from here.",
+      "example_ko": "이제 우리는 전 세계적으로, 함께, 느리고 삐걱거리는 정책 기구를 가동해 앞으로 놀라울 만큼 빠르게 불어날 위험과 기회에 대처해야 합니다.",
+      "asked_at": "2026-11-16"
+    },
+    {
+      "type": "word",
+      "query": "compound",
+      "meaning": "(점점) 불어나다, 복리로 커지다 / 악화시키다",
+      "nuance": "동사로 '합쳐져 더 커지다'. compound interest(복리)처럼 쌓인 위에 또 쌓여 가속적으로 늘어나는 느낌. 문제가 겹쳐 '악화되다'라는 뜻도 있음(compound the problem).",
+      "memorization_tip": "com(함께) + pound(놓다) → 함께 쌓아 놓다 → 눈덩이처럼 불어나다.",
+      "example_en": "We now, globally and collectively, need to activate a slow and rickety policy apparatus to deal with risks and opportunities that are going to compound surprisingly quickly from here.",
+      "example_ko": "이제 우리는 전 세계적으로, 함께, 느리고 삐걱거리는 정책 기구를 가동해 앞으로 놀라울 만큼 빠르게 불어날 위험과 기회에 대처해야 합니다.",
+      "asked_at": "2026-11-16"
+    },
+    {
+      "type": "word",
+      "query": "openness",
+      "meaning": "열린 태도, 개방성",
+      "nuance": "새로운 생각·제안·행동에 마음이 열려 있음. openness to ~ = ~에 대한 열린 자세. show increased openness to taking action = 행동에 나서는 데 더 열린 모습을 보이다.",
+      "memorization_tip": "open + -ness(명사) → 열려 있음.",
+      "example_en": "Many policymakers are showing increased openness to taking action, and it's been encouraging to see our peers come around to the same positions we've been advocating for over the past few years.",
+      "example_ko": "많은 정책 입안자들이 행동에 나서는 데 더 열린 태도를 보이고 있고, 동종 업계가 우리가 지난 몇 년간 주장해 온 입장으로 돌아서는 것을 보는 것도 고무적이었습니다.",
+      "asked_at": "2026-11-16"
+    },
+    {
+      "type": "phrase",
+      "query": "out of step with",
+      "meaning": "~와 보조가 맞지 않는, ~에 뒤처진",
+      "nuance": "행진할 때 발걸음이 안 맞는 데서 온 표현. 속도·흐름·시대와 맞지 않는다는 뜻(out of step with the times). 반대는 in step with.",
+      "memorization_tip": "군대 행진에서 혼자 발이 어긋난 병사 그림.",
+      "example_en": "This is good, but I worry that these early actions are at least a year out of step with AI's rapid progress.",
+      "example_ko": "좋은 일이지만, 저는 이런 초기 조치들이 AI의 빠른 발전보다 적어도 1년은 뒤처져 있다는 점이 걱정됩니다.",
+      "asked_at": "2026-11-16"
+    },
+    {
+      "type": "phrase",
+      "query": "lay out",
+      "meaning": "(생각·계획을) 펼쳐 보이다, 자세히 설명하다",
+      "nuance": "물건을 바닥에 펼쳐 놓듯, 계획·주장·사실을 체계적으로 하나씩 제시하다. lay out a plan/argument/vision. 명사 layout(배치)과 같은 그림.",
+      "memorization_tip": "lay(놓다) + out(펼쳐서) → 탁자 위에 하나씩 펼쳐 놓다.",
+      "example_en": "This essay is an attempt to close that gap: to lay out where the exponential is now, and the collective action needed to meet the moment.",
+      "example_ko": "이 글은 그 격차를 좁히려는 시도입니다. 기하급수적 곡선이 지금 어디에 와 있는지, 그리고 이 순간에 걸맞게 대응하려면 어떤 집단적 행동이 필요한지 펼쳐 보이려 합니다.",
+      "asked_at": "2026-11-16"
+    },
+    {
+      "type": "word",
+      "query": "perennial",
+      "meaning": "끊임없는, 해마다 되풀이되는, 다년생의",
+      "nuance": "오랫동안 계속되거나 반복해서 나타나는. perennial problem/issue = 늘 있어 온 고질적인 문제. 식물에서는 '다년생'.",
+      "memorization_tip": "per(내내) + ennial(해, annual과 같은 뿌리) → 해마다 내내.",
+      "example_en": "I will focus on five perennial policy areas that need re-imagining in an AI world: regulation and public safety, macroeconomics and tax policy, scientific innovation, the balance of power between state and society, and geopolitics.",
+      "example_ko": "저는 AI 세계에서 다시 상상해야 할 다섯 가지 오래된 정책 영역에 집중하겠습니다. 규제와 공공 안전, 거시경제와 조세 정책, 과학 혁신, 국가와 사회 사이의 힘의 균형, 그리고 지정학입니다.",
+      "asked_at": "2026-11-16"
+    },
+    {
+      "type": "word",
+      "query": "regulation",
+      "meaning": "규제, 규정",
+      "nuance": "정부·기관이 정한 규칙, 또는 규칙으로 통제하는 행위. 불가산으로는 '규제'(regulation of AI), 가산으로는 '규정'(new regulations). 동사 regulate, 규제 당국은 regulator.",
+      "memorization_tip": "regular(규칙적인)와 같은 뿌리 reg-(규칙, 다스리다) → 규칙으로 다스림.",
+      "example_en": "I will focus on five perennial policy areas that need re-imagining in an AI world: regulation and public safety, macroeconomics and tax policy, scientific innovation, the balance of power between state and society, and geopolitics.",
+      "example_ko": "저는 AI 세계에서 다시 상상해야 할 다섯 가지 오래된 정책 영역에 집중하겠습니다. 규제와 공공 안전, 거시경제와 조세 정책, 과학 혁신, 국가와 사회 사이의 힘의 균형, 그리고 지정학입니다.",
+      "asked_at": "2026-11-16"
+    },
+    {
+      "type": "word",
+      "query": "displacement",
+      "meaning": "(일자리) 대체, 쫓겨남, 이동",
+      "nuance": "원래 자리에서 밀려나는 것. job displacement = 기술 등으로 일자리를 잃는 것. 난민처럼 사람이 삶터에서 쫓겨나는 것도 displacement. 지난번 displaced의 명사형.",
+      "memorization_tip": "dis(떨어져) + place(자리) → 자리에서 떨어져 나감.",
+      "example_en": "Along with this essay, Anthropic is releasing a legislative proposal on frontier model testing and a policy framework for job displacement, for which we intend to provide substantial financial backing.",
+      "example_ko": "이 글과 함께 Anthropic은 최첨단 모델 테스트에 관한 입법 제안과 일자리 대체에 관한 정책 프레임워크를 공개하며, 여기에 상당한 재정 지원을 할 계획입니다.",
+      "asked_at": "2026-11-16"
+    },
+    {
+      "type": "word",
+      "query": "regulate",
+      "meaning": "규제하다",
+      "nuance": "규칙을 정해 통제하다. Regulating products = 제품을 규제하는 것(동명사 주어). 체온·속도 같은 것을 '조절하다'라는 뜻도 있음.",
+      "memorization_tip": "regulation의 동사형. reg-(다스리다).",
+      "example_en": "Regulating products makes them less likely to cause harm and has played an important role in improving lives around the world, but it can also directly reduce their benefits and indirectly disincentivize innovation.",
+      "example_ko": "제품을 규제하면 해를 끼칠 가능성이 줄고, 이는 전 세계 사람들의 삶을 개선하는 데 중요한 역할을 해 왔습니다. 하지만 규제는 제품의 이점을 직접 줄이고 간접적으로 혁신 의욕을 꺾을 수도 있습니다.",
+      "asked_at": "2026-11-16"
+    },
+    {
+      "type": "word",
+      "query": "disincentivize",
+      "meaning": "의욕을 꺾다, (~하지 않도록) 유인을 없애다",
+      "nuance": "어떤 행동을 할 동기를 줄이다. incentivize(장려하다)의 반대. 정책·제도가 사람들의 행동을 '하기 싫게' 만든다는 경제·정책 용어.",
+      "memorization_tip": "dis(반대) + incentive(유인, 인센티브) + -ize → 인센티브를 거꾸로 주다.",
+      "example_en": "Regulating products makes them less likely to cause harm and has played an important role in improving lives around the world, but it can also directly reduce their benefits and indirectly disincentivize innovation.",
+      "example_ko": "제품을 규제하면 해를 끼칠 가능성이 줄고, 이는 전 세계 사람들의 삶을 개선하는 데 중요한 역할을 해 왔습니다. 하지만 규제는 제품의 이점을 직접 줄이고 간접적으로 혁신 의욕을 꺾을 수도 있습니다.",
+      "asked_at": "2026-11-16"
+    },
+    {
+      "type": "word",
+      "query": "burdensome",
+      "meaning": "부담스러운, 짐이 되는",
+      "nuance": "시간·비용·노력이 많이 들어 무겁게 느껴지는. 규제·서류 작업·요건 등에 자주 씀(burdensome regulations). ineffective and burdensome = 효과는 없고 부담만 되는.",
+      "memorization_tip": "burden(짐) + -some(~한 성질) → 짐 같은.",
+      "example_en": "There is also the Hayekian point that regulators often lack the information needed to make the right decisions about complicated economic tradeoffs, so that regulation is often both ineffective and burdensome.",
+      "example_ko": "규제 당국에는 복잡한 경제적 득실에 대해 올바른 결정을 내리는 데 필요한 정보가 없는 경우가 많아서, 규제가 효과도 없고 부담만 되는 경우가 많다는 하이에크식 지적도 있습니다.",
+      "asked_at": "2026-11-16"
+    },
+    {
+      "type": "word",
+      "query": "loom",
+      "meaning": "(위협적으로) 드리우다, 어렴풋이 크게 다가오다",
+      "nuance": "커다란 것이 위협적으로 모습을 드러내거나 다가오다. loom large = 크게 다가오다, 매우 중요한 걱정거리가 되다. 마감·위기·위험과 자주 쓰임.",
+      "memorization_tip": "안개 속에서 거대한 그림자가 '불쑥' 나타나는 그림.",
+      "example_en": "These dynamics loomed large for AI in 2023-2024.",
+      "example_ko": "이런 역학은 2023~2024년 AI에 크게 드리워져 있었습니다.",
+      "asked_at": "2026-11-16"
+    },
+    {
+      "type": "word",
+      "query": "autonomous",
+      "meaning": "자율적인, 스스로 작동하는",
+      "nuance": "사람의 직접 통제 없이 스스로 판단·행동하는. autonomous vehicles(자율주행차), autonomous weapons(자율 무기), autonomous misbehavior(스스로 일으키는 일탈 행동).",
+      "memorization_tip": "autonomy(자율)의 형용사형. auto(스스로) + nomos(규칙).",
+      "example_en": "It was clear to Anthropic that AI might in the future be capable of producing biological weapons that could threaten millions, or autonomous misbehavior that in extreme cases could even threaten humanity itself.",
+      "example_ko": "Anthropic이 보기에 AI가 미래에 수백만 명을 위협할 수 있는 생물무기를 만들거나, 극단적인 경우 인류 자체를 위협할 수 있는 자율적 일탈 행동을 할 수 있다는 점은 분명했습니다.",
+      "asked_at": "2026-11-16"
+    },
+    {
+      "type": "word",
+      "query": "mitigate",
+      "meaning": "완화하다, 줄이다",
+      "nuance": "위험·피해·고통의 정도를 줄이다(없애는 게 아니라 '덜하게'). mitigate risks/impact/damage. 정책·안전 분야의 핵심 동사. 명사 mitigation.",
+      "memorization_tip": "miti(부드러운) + gate(만들다) → 부드럽게 만들다 = 완화하다.",
+      "example_en": "Less clear was the exact form in which the risks would appear, how best to test for them and mitigate them, and how they would play out in practice.",
+      "example_ko": "덜 분명했던 것은 그 위험이 정확히 어떤 형태로 나타날지, 어떻게 테스트하고 완화하는 게 최선인지, 실제로 어떻게 전개될지였습니다.",
+      "asked_at": "2026-11-16"
+    },
+    {
+      "type": "phrase",
+      "query": "ahead of time",
+      "meaning": "미리, 사전에",
+      "nuance": "어떤 일이 일어나기 전에. in advance, beforehand와 같은 뜻. 여기서는 '위험이 분명해지기 전에 미리 써 둔 법안'.",
+      "memorization_tip": "time(그때)보다 ahead(앞서) → 그 일이 오기 전에.",
+      "example_en": "There was therefore a high risk that legislation written ahead of time would end up being ineffective—creating pointless or low-value compliance requirements while missing the most crucial sources of actual risk.",
+      "example_ko": "그래서 미리 써 둔 법안은 결국 효과가 없을 위험이 컸습니다. 무의미하거나 가치 낮은 준수 요건만 만들어 내고 실제 위험의 가장 핵심적인 원천은 놓칠 수 있었죠.",
+      "asked_at": "2026-11-16"
+    },
+    {
+      "type": "word",
+      "query": "disclose",
+      "meaning": "공개하다, 밝히다",
+      "nuance": "숨겨져 있거나 알려지지 않은 정보를 공식적으로 알리다. disclose information/risks/conflicts of interest. reveal보다 공식·법적 뉘앙스. 명사 disclosure.",
+      "memorization_tip": "dis(반대) + close(닫다) → 닫힌 걸 열다.",
+      "example_en": "Developers of AI models should have to disclose their safety procedures and the tests that they run on their models and report on any critical safety incidents, so that the public and the scientific community could gain better visibility into risks as they emerge.",
+      "example_ko": "AI 모델 개발자는 자신의 안전 절차와 모델에 돌리는 테스트를 공개하고 중대한 안전 사고를 보고하도록 해서, 대중과 과학계가 위험이 드러나는 대로 더 잘 볼 수 있게 해야 한다는 것이었습니다.",
+      "asked_at": "2026-11-16"
+    },
+    {
+      "type": "word",
+      "query": "emerge",
+      "meaning": "드러나다, 나타나다",
+      "nuance": "숨어 있던 것이 모습을 드러내다, 새로 생겨나다. as they emerge = (위험이) 드러나는 대로. emerging markets/technologies(신흥 시장·기술).",
+      "memorization_tip": "e(밖으로) + merge(잠기다) → 물속에서 밖으로 떠오르다.",
+      "example_en": "Developers of AI models should have to disclose their safety procedures and the tests that they run on their models and report on any critical safety incidents, so that the public and the scientific community could gain better visibility into risks as they emerge.",
+      "example_ko": "AI 모델 개발자는 자신의 안전 절차와 모델에 돌리는 테스트를 공개하고 중대한 안전 사고를 보고하도록 해서, 대중과 과학계가 위험이 드러나는 대로 더 잘 볼 수 있게 해야 한다는 것이었습니다.",
+      "asked_at": "2026-11-16"
+    },
+    {
+      "type": "word",
+      "query": "definite",
+      "meaning": "확실한, 분명한, 명확한",
+      "nuance": "모호하지 않고 확정된. become more definite = 더 확실해지다. definitely(분명히)의 형용사형. definitive(결정적인, 최종적인)와 구분.",
+      "memorization_tip": "define(정의하다) → 경계가 정해진 = 분명한.",
+      "example_en": "When and if risks become more definite and their shape is more clear, then the evidence gained through transparency could be used to design smart legislation to precisely target the most concerning risks.",
+      "example_ko": "위험이 더 확실해지고 그 모습이 더 분명해지면, 투명성으로 얻은 증거를 활용해 가장 우려되는 위험을 정확히 겨냥하는 현명한 법안을 설계할 수 있습니다.",
+      "asked_at": "2026-11-16"
+    },
+    {
+      "type": "phrase",
+      "query": "back in the day",
+      "meaning": "예전에는, 왕년에",
+      "nuance": "꽤 오래전, 지금과 사정이 달랐던 시절을 회상할 때 쓰는 구어 표현. 약간 향수 어린 말투. in the old days, years ago와 비슷하지만 더 캐주얼함.",
+      "memorization_tip": "'그 시절(the day)로 돌아가면(back)' → 예전엔 말이야~",
+      "example_en": "Back in the day, critical thinking was taught as approaching new info with humble curiosity and a healthy dose of skepticism - take in different views, form your own opinion.",
+      "example_ko": "예전에는 비판적 사고를 겸손한 호기심과 적당한 회의심으로 새로운 정보에 접근하는 것, 즉 다양한 관점을 받아들이고 자기 의견을 세우는 것이라고 가르쳤습니다.",
+      "asked_at": "2026-11-16"
+    },
+    {
+      "type": "phrase",
+      "query": "a healthy dose of skepticism",
+      "meaning": "적당한(건전한) 회의심",
+      "nuance": "dose는 약의 '복용량'. a healthy dose of ~ = (몸에 좋을 만큼) 적당량의 ~. 의심을 너무 많지도 적지도 않게 '적정량' 갖는다는 비유. a healthy dose of humor/realism처럼도 씀.",
+      "memorization_tip": "약 처방처럼 '회의심 한 알' — 건강에 좋은 만큼만.",
+      "example_en": "Back in the day, critical thinking was taught as approaching new info with humble curiosity and a healthy dose of skepticism - take in different views, form your own opinion.",
+      "example_ko": "예전에는 비판적 사고를 겸손한 호기심과 적당한 회의심으로 새로운 정보에 접근하는 것, 즉 다양한 관점을 받아들이고 자기 의견을 세우는 것이라고 가르쳤습니다.",
+      "asked_at": "2026-11-16"
+    },
+    {
+      "type": "phrase",
+      "query": "buy into",
+      "meaning": "(생각·방식을) 받아들이다, 믿고 따르다",
+      "nuance": "원래는 '주식을 사서 지분을 갖다'. 비유적으로 어떤 아이디어·방식에 동의하고 몰입하다. fully bought into ~ = ~를 완전히 받아들인. buy-in(동의, 지지)이라는 명사도 자주 씀.",
+      "memorization_tip": "그 아이디어의 '주식을 산다' → 거기에 내 몫을 건다 = 믿고 따른다.",
+      "example_en": "For the engineers and product people who have fully bought into agentic workflows (running multiple sessions in parallel and expecting the models to improve), I'm here to say: I'm a big fan of these tools.",
+      "example_ko": "에이전트 워크플로(여러 세션을 병렬로 돌리고 모델이 계속 좋아지리라 기대하는 방식)를 완전히 받아들인 엔지니어와 제품 담당자분들께 말씀드리자면, 저는 이 도구들의 열렬한 팬입니다.",
+      "asked_at": "2026-11-16"
+    },
+    {
+      "type": "word",
+      "query": "aesthetic",
+      "meaning": "미적인, 미학의 / 미적 감각",
+      "nuance": "아름다움·취향·감각과 관련된. aesthetic processing = 미적 판단(무엇이 좋아 보이는지 느끼는 과정). 명사로 '미적 스타일, 취향'(a minimalist aesthetic). 발음 /esˈθetɪk/.",
+      "memorization_tip": "anesthetic(마취제 = 감각을 없앰)의 반대 → 감각으로 느끼는 = 미적인.",
+      "example_en": "In the past, most of our cognitive and aesthetic processing happened in the space between question and answer.",
+      "example_ko": "과거에는 우리의 인지적·미적 처리 대부분이 질문과 답 사이의 공간에서 일어났습니다.",
+      "asked_at": "2026-11-16"
+    },
+    {
+      "type": "word",
+      "query": "vigilance",
+      "meaning": "경계, 조심, 방심하지 않음",
+      "nuance": "위험이나 실수를 놓치지 않으려고 계속 주의를 기울이는 상태. relax your vigilance = 경계를 늦추다. 형용사 vigilant(경계하는).",
+      "memorization_tip": "vigil(밤샘 지킴) → 밤새 깨어 지키는 마음 = 경계.",
+      "example_en": "Getting fast, pleasant, often-correct answers is refreshing in a busy day, but that's also why it's easy to relax your vigilance.",
+      "example_ko": "바쁜 하루에 빠르고 기분 좋고 대체로 맞는 답을 받는 건 상쾌한 일이지만, 바로 그 때문에 경계를 늦추기도 쉽습니다.",
+      "asked_at": "2026-11-16"
+    },
+    {
+      "type": "word",
+      "query": "deferral",
+      "meaning": "(판단을) 맡김, 따름 / 연기",
+      "nuance": "defer는 ① 미루다(연기) ② defer to ~ = ~의 판단에 따르다. 이 글의 deferral은 ②번: 도구의 출력에 판단을 넘겨 버리는 상태. offloading(위임)과 surrender(항복) 사이 단계.",
+      "memorization_tip": "defer to the expert = 전문가에게 '양보해 따르다'. deferral = 그렇게 따르는 것.",
+      "example_en": "In the middle: deferral, where the output of the tool becomes your new input; the result has ceased to be a hypothesis.",
+      "example_ko": "중간에는 의존(deferral)이 있습니다. 도구의 출력이 그대로 여러분의 새 입력이 되고, 결과가 더 이상 가설이 아니게 된 상태입니다.",
+      "asked_at": "2026-11-16"
+    },
+    {
+      "type": "word",
+      "query": "cease",
+      "meaning": "그치다, 더 이상 ~이 아니게 되다",
+      "nuance": "계속되던 것이 멈추다. cease to be ~ = 더 이상 ~이 아니다. stop보다 격식 있고 문어적. has ceased to be a hypothesis = 이제 가설이 아니게 되었다(확정된 사실처럼 취급).",
+      "memorization_tip": "cease-fire(휴전 = 사격을 그침)으로 기억.",
+      "example_en": "In the middle: deferral, where the output of the tool becomes your new input; the result has ceased to be a hypothesis.",
+      "example_ko": "중간에는 의존(deferral)이 있습니다. 도구의 출력이 그대로 여러분의 새 입력이 되고, 결과가 더 이상 가설이 아니게 된 상태입니다.",
+      "asked_at": "2026-11-16"
+    },
+    {
+      "type": "phrase",
+      "query": "coined by",
+      "meaning": "~가 만든(용어·표현)",
+      "nuance": "coin은 동사로 '(새 단어·표현을) 만들어 내다'. a term coined by ~ = ~가 만든 용어. 동전을 주조하듯 새 말을 찍어 낸다는 그림.",
+      "memorization_tip": "coin(동전)을 찍어 내듯 새 단어를 '주조'하다.",
+      "example_en": "Cognitive surrender is a term coined by Steven Shaw and Gideon Nave at Wharton.",
+      "example_ko": "인지적 항복은 와튼 스쿨의 Steven Shaw와 Gideon Nave가 만든 용어입니다.",
+      "asked_at": "2026-11-16"
+    },
+    {
+      "type": "phrase",
+      "query": "drift down",
+      "meaning": "(서서히) 아래로 흘러가다",
+      "nuance": "drift = 의도 없이 물살·바람에 떠밀려 가다. drift down the spectrum = 자기도 모르게 스펙트럼 아래쪽으로 미끄러지다. 결정이 아니라 '서서히, 무심코'라는 뉘앙스가 핵심.",
+      "memorization_tip": "표류(drift)하는 배 — 노를 젓지 않으면 저절로 떠내려간다.",
+      "example_en": "It fits neatly what I've been seeing: as trust (or laziness) increases, people drift down the spectrum.",
+      "example_ko": "제가 봐 온 것과 딱 맞아떨어집니다. 신뢰(혹은 게으름)가 커질수록 사람들은 스펙트럼 아래로 흘러내려 갑니다.",
+      "asked_at": "2026-11-16"
+    },
+    {
+      "type": "word",
+      "query": "gradual",
+      "meaning": "점진적인, 서서히 일어나는",
+      "nuance": "갑자기가 아니라 조금씩 단계적으로. a gradual change/decline. 부사 gradually. 반대는 sudden, abrupt.",
+      "memorization_tip": "grade(단계, 등급) → 한 단계씩 = 점진적인.",
+      "example_en": "The transition is rarely observed, because the steps are each gradual and seem reasonable.",
+      "example_ko": "각 단계가 점진적이고 합리적으로 보이기 때문에 그 이행은 거의 눈에 띄지 않습니다.",
+      "asked_at": "2026-11-16"
+    },
+    {
+      "type": "word",
+      "query": "skim",
+      "meaning": "대충 훑어보다",
+      "nuance": "자세히 읽지 않고 요점만 빠르게 훑다. skim (through) a document. scan은 '특정 정보를 찾아' 훑는 것, skim은 '전체를 대충' 훑는 것.",
+      "memorization_tip": "우유 위 기름막을 걷어 내듯(skim milk) 표면만 살짝 걷어 읽기.",
+      "example_en": "You read the last answer well, so you skim the next one.",
+      "example_ko": "직전 답을 꼼꼼히 읽었으니 다음 답은 대충 훑어봅니다.",
+      "asked_at": "2026-11-16"
+    },
+    {
+      "type": "word",
+      "query": "erode",
+      "meaning": "침식하다, 서서히 약화시키다",
+      "nuance": "물·바람이 바위를 깎듯 조금씩 깎여 나가다. 비유적으로 신뢰·이해·권리가 서서히 약해지다(erode trust). an eroding understanding = 점점 깎여 나가는 이해.",
+      "memorization_tip": "e(밖으로) + rode(갉아먹다, rodent 설치류와 같은 뿌리) → 갉아먹듯 깎다.",
+      "example_en": "Margaret-Anne Storey has written about how this shows up in teams as an eroding understanding of a shared system theory.",
+      "example_ko": "Margaret-Anne Storey는 이것이 팀 안에서 공유된 시스템 이론에 대한 이해가 침식되는 모습으로 나타난다고 썼습니다.",
+      "asked_at": "2026-11-16"
+    },
+    {
+      "type": "word",
+      "query": "pristine",
+      "meaning": "티 하나 없이 깨끗한, 완벽한 상태의",
+      "nuance": "처음 그대로 손상 없이 깨끗한. pristine condition(새것 같은 상태), pristine beaches. 여기서는 겉보기엔 코드가 흠잡을 데 없어 보인다는 뜻(그래서 더 위험).",
+      "memorization_tip": "prime/primitive처럼 '처음의' → 처음 상태 그대로 깨끗한.",
+      "example_en": "The codebase looks pristine and the tests pass.",
+      "example_ko": "코드베이스는 깔끔해 보이고 테스트도 통과합니다.",
+      "asked_at": "2026-11-16"
+    },
+    {
+      "type": "phrase",
+      "query": "sign off on",
+      "meaning": "승인하다, 결재하다",
+      "nuance": "문서·계획에 서명해서 공식적으로 OK하다. sign off on a proposal/budget. 여기서는 목차만 보고 승인해 버리는 걸 비판. sign off만 쓰면 '(방송·편지를) 마치다'라는 뜻도 있음.",
+      "memorization_tip": "결재 서류 맨 아래에 사인(sign)하고 넘기기(off).",
+      "example_en": "The same applies when you've read the table of contents of a strategy doc or spec and signed off on it.",
+      "example_ko": "전략 문서나 명세서의 목차만 읽고 승인했을 때도 마찬가지입니다.",
+      "asked_at": "2026-11-16"
+    },
+    {
+      "type": "phrase",
+      "query": "advocate for",
+      "meaning": "~을 지지하다, 옹호하다, 주장하다",
+      "nuance": "어떤 정책·생각·사람을 공개적으로 지지하고 밀어주다. advocate for change/the impossible. 명사 advocate는 '옹호자, 지지자'(safety advocates). 동사일 때 for 없이 쓰기도 함.",
+      "memorization_tip": "ad(~에게) + voc(목소리, voice) → 누군가를 위해 목소리를 내다.",
+      "example_en": "To be clear, I'm not advocating for the impossible.",
+      "example_ko": "분명히 해 두자면, 불가능한 걸 하자는 게 아닙니다.",
+      "asked_at": "2026-11-16"
+    },
+    {
+      "type": "word",
+      "query": "recoverable",
+      "meaning": "회복할 수 있는, 되찾을 수 있는",
+      "nuance": "잃었거나 나빠진 것을 원래대로 되돌릴 수 있는. recoverable data/debt/loss. 반대는 unrecoverable, irrecoverable.",
+      "memorization_tip": "recover(회복하다) + able.",
+      "example_en": "As I've written about before, this sort of debt is more recoverable than most engineers expect.",
+      "example_ko": "전에 쓴 적이 있듯이, 이런 종류의 부채는 대부분의 엔지니어가 예상하는 것보다 회복이 쉽습니다.",
+      "asked_at": "2026-11-16"
+    },
+    {
+      "type": "word",
+      "query": "stakes",
+      "meaning": "걸려 있는 것, (성패에 따른) 이해관계",
+      "nuance": "도박에서 거는 판돈에서 온 말. the stakes are high/low = 걸린 게 크다/작다. raise the stakes = 판을 키우다. 복수형 stakes로 씀.",
+      "memorization_tip": "포커 판에 쌓인 판돈 — 크면 high stakes, 작으면 low stakes.",
+      "example_en": "Where the stakes are low, feel free to delegate entirely.",
+      "example_ko": "걸린 게 크지 않은 일이라면 통째로 맡겨도 괜찮습니다.",
+      "asked_at": "2026-11-16"
+    },
+    {
+      "type": "word",
+      "query": "cede",
+      "meaning": "(권리·통제권을) 넘겨주다, 양도하다",
+      "nuance": "원래 가진 권리·영토·통제권을 다른 쪽에 내주다. cede ownership/control/territory. give up보다 격식 있고 '마지못해, 공식적으로'라는 뉘앙스.",
+      "memorization_tip": "concede(양보하다)와 같은 뿌리 → 물러나서 넘겨주다.",
+      "example_en": "When you can't explain the answer to a question, even by way of your agent, you've ceded ownership.",
+      "example_ko": "에이전트를 거쳐서도 어떤 질문의 답을 설명할 수 없다면, 여러분은 주인의식을 넘겨준 것입니다.",
+      "asked_at": "2026-11-16"
+    },
+    {
+      "type": "word",
+      "query": "absurdly",
+      "meaning": "어처구니없을 만큼, 터무니없이",
+      "nuance": "말이 안 될 정도로. absurdly simple/expensive/child-like. 놀라움이나 자조를 담아 강조할 때 씀. 형용사 absurd(터무니없는).",
+      "memorization_tip": "absurd → '말도 안 되게'. ridiculously와 비슷한 강조 부사.",
+      "example_en": "When written out, it looks absurdly child-like, but it forces you to think in terms of categories that you'd otherwise ignore.",
+      "example_ko": "써 놓고 보면 우스울 만큼 유치해 보이지만, 그러지 않았다면 무시했을 범주로 생각하도록 강제해 줍니다.",
+      "asked_at": "2026-11-16"
+    },
+    {
+      "type": "word",
+      "query": "formulate",
+      "meaning": "(생각·가설·계획을) 세우다, 정리해 표현하다",
+      "nuance": "막연한 생각을 구체적인 형태로 만들다. formulate a hypothesis/plan/strategy. make보다 '체계적으로 짜서 만든다'는 뉘앙스.",
+      "memorization_tip": "formula(공식) + -ate → 공식처럼 형태를 갖추게 하다.",
+      "example_en": "Did I formulate a hypothesis before asking?",
+      "example_ko": "묻기 전에 가설을 세웠는가?",
+      "asked_at": "2026-11-16"
+    },
+    {
+      "type": "word",
+      "query": "non-trivial",
+      "meaning": "사소하지 않은, 상당히 복잡한",
+      "nuance": "trivial(사소한, 하찮은)의 반대. 개발·수학에서 '만만치 않은, 생각을 좀 해야 하는'이라는 뜻으로 자주 씀. a non-trivial task/amount.",
+      "memorization_tip": "non(아닌) + trivial(하찮은). trivia(잡학 퀴즈)의 하찮은 정보와 연결.",
+      "example_en": "Before I run an agent on any non-trivial task, I write down, even just in my head, what I think the answer might be.",
+      "example_ko": "사소하지 않은 작업에 에이전트를 돌리기 전에, 저는 머릿속으로라도 답이 무엇일지 적어 둡니다.",
+      "asked_at": "2026-11-16"
+    },
+    {
+      "type": "phrase",
+      "query": "in light of",
+      "meaning": "~을 고려하여, ~에 비추어",
+      "nuance": "새로 알게 된 사실을 감안해서. in light of new information/recent events. considering, given과 비슷하지만 더 격식 있음.",
+      "memorization_tip": "새 정보라는 '빛'에 비춰 다시 보니 → 판단이 달라진다.",
+      "example_en": "You're always welcome to change your mind in light of new information.",
+      "example_ko": "새로운 정보를 보고 생각을 바꾸는 건 언제든 괜찮습니다.",
+      "asked_at": "2026-11-16"
+    },
+    {
+      "type": "word",
+      "query": "whatsoever",
+      "meaning": "전혀, 조금도 (부정 강조)",
+      "nuance": "no, any 뒤에 붙어 부정을 강하게 강조. no guidance whatsoever = 실마리가 전혀 없는. at all과 같은 뜻이지만 더 강하고 단호함.",
+      "memorization_tip": "what + so + ever → '무엇이든 간에' → 그 무엇도 없다.",
+      "example_en": "If you have no guidance whatsoever, ask for what Thariq Shihipar calls a blind spot pass: give the model what you know and have it find your unknown unknowns.",
+      "example_ko": "아무 실마리도 없다면 Thariq Shihipar가 말하는 '사각지대 점검(blind spot pass)'을 요청하세요. 아는 것을 모델에게 주고, 여러분이 모르는지도 모르는 것들을 찾게 하는 겁니다.",
+      "asked_at": "2026-11-16"
+    },
+    {
+      "type": "word",
+      "query": "self-assessment",
+      "meaning": "자기 평가",
+      "nuance": "스스로 자기 능력·상태·결과를 평가하는 것. 여기서는 모델이 스스로 '얼마나 확신하는지' 내놓는 평가. 실제 테스트보다 덜 믿을 만하다는 맥락.",
+      "memorization_tip": "self(스스로) + assessment(평가) → 셀프 채점.",
+      "example_en": "A model's self-assessment of confidence is much less valuable than an actual test you can perform, so give it one.",
+      "example_ko": "모델이 스스로 평가한 확신도는 여러분이 실제로 돌려 볼 수 있는 테스트보다 훨씬 가치가 낮으니, 테스트를 하나 주세요.",
+      "asked_at": "2026-11-16"
+    },
+    {
+      "type": "word",
+      "query": "confidence",
+      "meaning": "확신(도), 자신감, 신뢰",
+      "nuance": "어떤 것이 맞다고 믿는 정도. AI·통계 맥락에서는 '답이 맞을 확률에 대한 확신도'(confidence score). 사람에겐 '자신감', 관계에선 '신뢰'(in confidence = 비밀로).",
+      "memorization_tip": "con(완전히) + fid(믿다, fidelity) → 완전히 믿음.",
+      "example_en": "A model's self-assessment of confidence is much less valuable than an actual test you can perform, so give it one.",
+      "example_ko": "모델이 스스로 평가한 확신도는 여러분이 실제로 돌려 볼 수 있는 테스트보다 훨씬 가치가 낮으니, 테스트를 하나 주세요.",
+      "asked_at": "2026-11-16"
+    },
+    {
+      "type": "phrase",
+      "query": "take a hard stance",
+      "meaning": "강경한 입장을 취하다",
+      "nuance": "stance = 입장, 태도(원래는 '서 있는 자세'). take a hard/firm stance on ~ = ~에 대해 확고한(강경한) 입장을 취하다. soft stance는 '유연한 입장'.",
+      "memorization_tip": "stance = stand(서다) → 두 발을 단단히 딛고 선 자세.",
+      "example_en": "When I've taken a hard stance on something that's somewhat open-ended, I'll ask more than one model to argue the opposite side, then review the output and form my own opinion.",
+      "example_ko": "다소 열린 문제에 대해 강한 입장을 취했을 때, 저는 여러 모델에게 반대편 논리를 펼치게 한 뒤 그 결과를 검토하고 제 의견을 세웁니다.",
+      "asked_at": "2026-11-16"
+    },
+    {
+      "type": "word",
+      "query": "open-ended",
+      "meaning": "열린, 정해진 답이 없는",
+      "nuance": "답이나 결론, 끝이 정해져 있지 않은. open-ended question(주관식·열린 질문), open-ended problem. 반대는 closed(정답이 정해진).",
+      "memorization_tip": "끝(end)이 열려(open) 있는 → 정해진 결말이 없다.",
+      "example_en": "When I've taken a hard stance on something that's somewhat open-ended, I'll ask more than one model to argue the opposite side, then review the output and form my own opinion.",
+      "example_ko": "다소 열린 문제에 대해 강한 입장을 취했을 때, 저는 여러 모델에게 반대편 논리를 펼치게 한 뒤 그 결과를 검토하고 제 의견을 세웁니다.",
+      "asked_at": "2026-11-16"
+    },
+    {
+      "type": "word",
+      "query": "answerability",
+      "meaning": "책임지고 답할 수 있음, 해명 책임",
+      "nuance": "자기가 한 일에 대해 질문받았을 때 설명하고 책임질 수 있는 상태. accountability(책임)와 비슷하지만 '물어보면 답할 수 있는가'에 초점. the bar for answerability = 해명 책임의 기준선.",
+      "memorization_tip": "answer + able + ity → 대답할 수 있는 성질.",
+      "example_en": "I believe that this is the bar for answerability.",
+      "example_ko": "저는 이것이 '책임지고 답할 수 있음'의 기준이라고 생각합니다.",
+      "asked_at": "2026-11-16"
+    },
+    {
+      "type": "word",
+      "query": "tangible",
+      "meaning": "손에 잡히는, 실재하는, 구체적인",
+      "nuance": "만질 수 있는 → 눈으로 확인할 수 있는 구체적 증거·결과. tangible results/evidence/benefits. 반대는 intangible(무형의).",
+      "memorization_tip": "tang(만지다, tact·contact와 같은 뿌리) + ible → 만질 수 있는.",
+      "example_en": "The finish line for agent work should be something tangible: a test passing, a screenshot, a log or trace.",
+      "example_ko": "에이전트 작업의 결승선은 통과한 테스트, 스크린샷, 로그나 트레이스처럼 손에 잡히는 것이어야 합니다.",
+      "asked_at": "2026-11-16"
+    },
+    {
+      "type": "word",
+      "query": "norm",
+      "meaning": "기준, 표준, 일반적인 관행",
+      "nuance": "보통 그렇게 하는 것, 당연하게 여겨지는 기준. the norm = 일반적인 것, 기본값. social norms(사회 규범). normal(정상적인)과 같은 뿌리.",
+      "memorization_tip": "norm → normal. '당연히 늘 하는 기본값'.",
+      "example_en": "None of this needs to be the norm, of course; knowing when to go deep is a skill.",
+      "example_ko": "물론 이 모든 게 늘 기본이어야 하는 건 아닙니다. 언제 깊이 들어갈지 아는 것도 기술입니다.",
+      "asked_at": "2026-11-16"
+    },
+    {
+      "type": "phrase",
+      "query": "rule of thumb",
+      "meaning": "경험칙, 주먹구구식 원칙",
+      "nuance": "정확한 공식은 아니지만 경험상 대체로 맞는 실용적인 기준. As a rule of thumb, ~ = 대략적인 원칙으로는 ~.",
+      "memorization_tip": "옛날 엄지(thumb) 폭으로 길이를 재던 '대략적인 기준'에서 유래.",
+      "example_en": "My favorite rule of thumb from our write-up on how the Claude Code team does code review is: \"If you can't say what the checks would miss, ask for a real review rather than a quick approval.\"",
+      "example_ko": "Claude Code 팀의 코드 리뷰 방식에 관한 글에서 제가 가장 좋아하는 경험칙은 이것입니다. \"체크가 무엇을 놓칠지 말할 수 없다면, 빠른 승인 대신 제대로 된 리뷰를 요청하라.\"",
+      "asked_at": "2026-11-16"
+    },
+    {
+      "type": "word",
+      "query": "synthesize",
+      "meaning": "종합하다, 합성하다",
+      "nuance": "여러 자료·정보를 모아 하나의 결론·요약으로 엮다. synthesize research/feedback. 화학에서는 '합성하다'. 명사 synthesis.",
+      "memorization_tip": "syn(함께) + thesis(놓다) → 함께 모아 놓다 = 종합.",
+      "example_en": "If an agent has synthesized fifty customer calls for you, or a competitive analysis, check a couple of the source documents to make sure the summary is accurate.",
+      "example_ko": "에이전트가 고객 통화 50건이나 경쟁사 분석을 종합해 줬다면, 원본 자료 몇 개를 확인해 요약이 정확한지 보세요.",
+      "asked_at": "2026-11-16"
     }
   ]
 }

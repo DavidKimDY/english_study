@@ -76,6 +76,118 @@
       "nuance": "decide for themselves = (남이 정해 주지 않고) 스스로 판단하다. cloud는 동사로 ‘(판단·시야를) 흐리게 하다’ — cloud one's judgment/view. 자신의 편향 가능성을 인정하며 독자에게 판단을 넘기는 겸손한 마무리.",
       "memorization_tip": "cloud(구름)가 시야를 가리듯 → cloud my view = 내 시야를 흐리다.",
       "asked_at": "2026-11-05"
+    },
+    {
+      "en": "AI’s scaling laws, which predict an exponential increase in general cognitive capabilities with increasing computing power, now have over a decade of empirical evidence behind them.",
+      "ko": "컴퓨팅 파워가 늘수록 일반 인지 능력이 기하급수적으로 증가한다고 예측하는 AI의 스케일링 법칙은 이제 10년이 넘는 경험적 증거를 갖추고 있습니다.",
+      "nuance": "which ~ computing power까지가 scaling laws를 설명하는 삽입절. 핵심 뼈대는 'AI’s scaling laws … now have over a decade of empirical evidence behind them'. have evidence behind them = 증거가 뒷받침하고 있다.",
+      "memorization_tip": "주어(scaling laws) + 설명(which predict …) + 동사(have) — 콤마 사이를 걷어 내고 읽으면 짧은 문장.",
+      "asked_at": "2026-11-16"
+    },
+    {
+      "en": "But to those looking only at what AI could do at the time, it looked like a much more mundane technology—similar perhaps to the latest consumer app or cryptocurrency.",
+      "ko": "하지만 당시 AI가 할 수 있는 것만 본 사람들에게는 훨씬 평범한 기술, 어쩌면 최신 소비자 앱이나 암호화폐와 비슷한 것으로 보였습니다.",
+      "nuance": "to those looking only at ~ = ~만 보는 사람들에게는(관점). it looked like ~ = ~처럼 보였다. 대시(—) 뒤에 similar perhaps to ~로 예를 덧붙이는 구조.",
+      "memorization_tip": "'누구에게 → 어떻게 보였나 → 예시' 3단 구조. mundane(평범한)이 핵심 단어.",
+      "asked_at": "2026-11-16"
+    },
+    {
+      "en": "It was hard to convince most policymakers and companies that anything other than a laissez faire attitude made sense.",
+      "ko": "대부분의 정책 입안자와 기업에게 자유방임 외의 태도가 타당하다고 설득하기는 어려웠습니다.",
+      "nuance": "convince A that ~ = A에게 ~라고 납득시키다. anything other than ~ = ~ 외의 무엇이든. make sense = 타당하다. 즉 '자유방임 말고 다른 건 다 말이 안 된다고 여겼다'는 뜻.",
+      "memorization_tip": "It was hard to convince A that B = A를 B라고 설득하기 어려웠다. anything other than = '그거 빼고 아무거나'.",
+      "asked_at": "2026-11-16"
+    },
+    {
+      "en": "And to be fair, the fact that AI’s radical effects were not yet present, and that we didn’t know exactly what shape they might take, made it difficult to design the right policies even if there had been the will to act.",
+      "ko": "그리고 공정하게 말하자면, AI의 급진적 효과가 아직 나타나지 않았고 그것이 정확히 어떤 형태일지도 몰랐기 때문에, 설령 행동할 의지가 있었더라도 올바른 정책을 설계하기는 어려웠습니다.",
+      "nuance": "to be fair = 공정하게 말하자면(상대 입장을 인정할 때). 주어는 'the fact that A, and that B' 전체, 동사는 made. made it difficult to ~ even if there had been the will to act = 설령 행동할 의지가 있었더라도 ~하기 어렵게 만들었다(가정법 과거완료).",
+      "memorization_tip": "긴 주어(the fact that …, and that …) → made it difficult. 주어가 길면 동사 made를 먼저 찾기.",
+      "asked_at": "2026-11-16"
+    },
+    {
+      "en": "Given the limits imposed by this situation, many safety advocates (including Anthropic) have so far been focused on advocating for policy actions that preserve optionality, tee up a fast reaction in the future, or give the world better insight into what is coming down the pike – things like transparency legislation, export controls on chips, and data collection on AI’s labor effects.",
+      "ko": "이런 상황의 한계 때문에, (Anthropic을 포함한) 많은 안전 옹호자들은 지금까지 선택지를 보존하거나, 미래의 빠른 대응을 준비해 두거나, 앞으로 닥칠 일을 세상이 더 잘 내다보게 하는 정책을 주장하는 데 집중해 왔습니다. 투명성 법안, 칩 수출 통제, AI가 노동에 미치는 영향에 대한 데이터 수집 같은 것들입니다.",
+      "nuance": "Given ~ = ~을 고려하면. policy actions that ① preserve optionality, ② tee up a fast reaction, ③ give the world better insight 세 가지를 나열. coming down the pike = 곧 다가오는(미국 구어). 대시 뒤는 구체적 예시.",
+      "memorization_tip": "that 뒤 동사 3개(preserve / tee up / give)를 손가락으로 세며 읽기. down the pike = 고속도로(turnpike)를 따라 다가오는 그림.",
+      "asked_at": "2026-11-16"
+    },
+    {
+      "en": "Less clear was the exact form in which the risks would appear, how best to test for them and mitigate them, and how they would play out in practice.",
+      "ko": "덜 분명했던 것은 그 위험이 정확히 어떤 형태로 나타날지, 어떻게 테스트하고 완화하는 게 최선인지, 실제로 어떻게 전개될지였습니다.",
+      "nuance": "도치 문장: 원래 순서는 'The exact form …, how best to …, and how … was less clear.' 보어 Less clear를 앞으로 빼서 앞 문장(It was clear …)과 대비시킴. play out = (상황이) 전개되다.",
+      "memorization_tip": "It was clear … / Less clear was … — clear ↔ less clear 대비를 위해 뒤집은 문장.",
+      "asked_at": "2026-11-16"
+    },
+    {
+      "en": "To be clear, I'm not advocating for the impossible.",
+      "ko": "분명히 해 두자면, 불가능한 걸 하자는 게 아닙니다.",
+      "nuance": "To be clear = 분명히 말하자면(오해를 막으려 미리 선을 그을 때). advocate for the impossible = 불가능한 것을 주장하다. 'the + 형용사'는 '~한 것'이라는 명사 역할(the impossible = 불가능한 일).",
+      "memorization_tip": "To be clear, I'm not saying ~ 패턴으로 '오해하지 마세요'를 정중하게.",
+      "asked_at": "2026-11-16"
+    },
+    {
+      "en": "Take the handoff where being wrong is cheap, keep the reasoning where others will have to deal with the consequences.",
+      "ko": "틀려도 대가가 작은 곳에서는 넘기고, 다른 사람들이 결과를 감당해야 하는 곳에서는 판단을 직접 쥐고 있으세요.",
+      "nuance": "Take ~ where A, keep ~ where B의 대구 명령문. handoff = (일·책임을) 넘김. where being wrong is cheap = 틀려도 대가가 작은 곳에서. deal with the consequences = 결과를 감당하다.",
+      "memorization_tip": "Take ↔ Keep, cheap ↔ consequences. 넘길 곳 / 쥐고 있을 곳 두 칸으로 나눠 기억.",
+      "asked_at": "2026-11-16"
+    },
+    {
+      "en": "When written out, it looks absurdly child-like, but it forces you to think in terms of categories that you'd otherwise ignore.",
+      "ko": "써 놓고 보면 우스울 만큼 유치해 보이지만, 그러지 않았다면 무시했을 범주로 생각하도록 강제해 줍니다.",
+      "nuance": "When written out = When it is written out(주어+be동사 생략된 분사구문). think in terms of ~ = ~의 관점(틀)에서 생각하다. that you'd otherwise ignore = 그러지 않았다면 무시했을(otherwise가 가정 역할).",
+      "memorization_tip": "When written out(써 놓으면) / otherwise(안 그랬으면) — 두 생략·가정 장치를 잡기.",
+      "asked_at": "2026-11-16"
+    },
+    {
+      "en": "If you have no guidance whatsoever, ask for what Thariq Shihipar calls a blind spot pass: give the model what you know and have it find your unknown unknowns.",
+      "ko": "아무 실마리도 없다면 Thariq Shihipar가 말하는 '사각지대 점검(blind spot pass)'을 요청하세요. 아는 것을 모델에게 주고, 여러분이 모르는지도 모르는 것들을 찾게 하는 겁니다.",
+      "nuance": "what Thariq Shihipar calls a blind spot pass = Thariq Shihipar가 'blind spot pass'라고 부르는 것(what ~ calls A 패턴). have it find ~ = 그것(모델)이 ~를 찾게 하다(사역 have). unknown unknowns = 모르는지도 모르는 것들.",
+      "memorization_tip": "what X calls Y = X가 Y라고 부르는 것. have + 목적어 + 동사원형 = 시키다.",
+      "asked_at": "2026-11-16"
+    },
+    {
+      "en": "Have I heard the counter argument from a different angle?",
+      "ko": "다른 각도에서 나온 반론을 들어 봤는가?",
+      "nuance": "현재완료 의문문 Have I heard ~? = ~을 들어 본 적이 있는가? counter argument = 반론. from a different angle = 다른 각도(관점)에서.",
+      "memorization_tip": "counter(반대) + argument(주장). 스스로에게 던지는 체크리스트 질문 형태.",
+      "asked_at": "2026-11-16"
+    },
+    {
+      "en": "When I've taken a hard stance on something that's somewhat open-ended, I'll ask more than one model to argue the opposite side, then review the output and form my own opinion.",
+      "ko": "다소 열린 문제에 대해 강한 입장을 취했을 때, 저는 여러 모델에게 반대편 논리를 펼치게 한 뒤 그 결과를 검토하고 제 의견을 세웁니다.",
+      "nuance": "When I've taken ~ = ~한 상태일 때(현재완료로 '이미 입장을 정한 뒤'). somewhat open-ended = 다소 열린. ask A to argue the opposite side = A에게 반대편 논리를 펼치게 하다. then review … and form … 으로 동사가 이어짐.",
+      "memorization_tip": "순서대로: 입장 정함 → 여러 모델이 반대 논리 → 검토 → 내 의견. 4단계 흐름으로 기억.",
+      "asked_at": "2026-11-16"
+    },
+    {
+      "en": "This applies to code and to anything else that you're delivering.",
+      "ko": "코드뿐 아니라 여러분이 내놓는 모든 것에 해당됩니다.",
+      "nuance": "apply to ~ = ~에 해당되다, 적용되다. anything else that you're delivering = 여러분이 내놓는(전달하는) 다른 모든 것. deliver는 '배달하다'뿐 아니라 '(결과물을) 내놓다'.",
+      "memorization_tip": "This applies to A and to B = A에도 B에도 해당된다.",
+      "asked_at": "2026-11-16"
+    },
+    {
+      "en": "When you give an agent the means to verify what it's doing, whether that be by way of end-to-end tests, property tests, or by way of actual app interactions, it can make a change, run the verification test, read the output, and attempt again all before you've looked at anything.",
+      "ko": "엔드투엔드 테스트든, 속성 테스트든, 실제 앱 조작이든 에이전트에게 자기 작업을 검증할 수단을 주면, 여러분이 아무것도 보기 전에 변경하고, 검증 테스트를 돌리고, 출력을 읽고, 다시 시도할 수 있습니다.",
+      "nuance": "When you give an agent the means to ~ = 에이전트에게 ~할 수단을 주면. whether that be A, B, or C = A든 B든 C든(be는 가정법 원형). it can make…, run…, read…, and attempt again — 동사 4개 나열. all before ~ = 이 모든 걸 ~하기 전에.",
+      "memorization_tip": "give the means → whether that be (예시) → it can 동사 4개 → before. 4덩어리로 끊어 읽기.",
+      "asked_at": "2026-11-16"
+    },
+    {
+      "en": "Define \"verified\" upfront, because post-facto, you'll rationalize any outcome.",
+      "ko": "'검증됨'의 정의는 미리 정해 두세요. 사후에는 어떤 결과든 합리화하게 되니까요.",
+      "nuance": "upfront = 미리, 처음부터. post-facto = 사후에(라틴어 post facto, '사실 이후'). rationalize = (그럴듯한 이유를 붙여) 합리화하다. 미리 기준을 정하지 않으면 어떤 결과든 '이 정도면 됐지'로 정당화하게 된다는 경고.",
+      "memorization_tip": "upfront(사전) ↔ post-facto(사후) 대비. rational(합리적) + ize = 합리적인 척 만들다.",
+      "asked_at": "2026-11-16"
+    },
+    {
+      "en": "When you receive a finish notification from an agent, before you look at the summary, first review the code snippet of the command executed and its output.",
+      "ko": "에이전트에게서 완료 알림을 받으면, 요약을 보기 전에 먼저 실행된 명령의 코드 조각과 그 출력을 검토하세요.",
+      "nuance": "When you receive ~, before you look at ~, first review ~ — 시간 순서를 알려 주는 절이 두 개 앞에 오고 명령문 review가 핵심. the code snippet of the command executed = 실행된 명령의 코드 조각(executed가 뒤에서 command를 꾸밈).",
+      "memorization_tip": "알림 받음 → (요약 보기 전에) → 먼저 명령과 출력 확인. 'summary보다 evidence 먼저'.",
+      "asked_at": "2026-11-16"
     }
   ]
 }
