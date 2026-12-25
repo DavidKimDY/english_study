@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#eef3f0" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="english study" />
+  <title>전치사 연습 · english study</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&family=Sora:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --ink: #1c2430;
+      --muted: #5a6778;
+      --line: rgba(28, 36, 48, 0.1);
+      --paper: #f3f6f4;
+      --wash: #d9e6e1;
+      --accent: #0f6e5c;
+      --warn: #b4531f;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    [hidden] { display: none !important; }
+
+    html, body {
+      min-height: 100%;
+      font-family: "Sora", system-ui, -apple-system, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+      -webkit-text-size-adjust: 100%;
+      color: var(--ink);
+      -webkit-tap-highlight-color: transparent;
+      background:
+        radial-gradient(120% 80% at 10% -10%, #e7f1ec 0%, transparent 55%),
+        radial-gradient(90% 70% at 100% 0%, #dce8f2 0%, transparent 50%),
+        linear-gradient(165deg, #eef3f0 0%, var(--paper) 48%, var(--wash) 100%);
+      background-attachment: fixed;
+    }
+
+    body {
+      min-height: 100dvh;
+      padding: calc(0.5rem + env(safe-area-inset-top, 0px)) 1.25rem calc(2rem + env(safe-area-inset-bottom, 0px));
+    }
+
+    main { width: 100%; max-width: 420px; margin: 0 auto; }
+
+    .back {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      padding: 0 0.5rem;
+      margin-left: -0.5rem;
+      border-radius: 0.75rem;
+      font-family: "Fraunces", serif;
+      font-weight: 650;
+      font-size: 1.05rem;
+      letter-spacing: -0.02em;
+      color: inherit;
+      text-decoration: none;
+      margin-bottom: 1rem;
+    }
+
+    .back:active { background: rgba(15, 110, 92, 0.12); }
+
+    h1 {
+      font-family: "Fraunces", serif;
+      font-weight: 650;
+      font-size: 1.8rem;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.4rem;
+    }
+
+    .sub { color: var(--muted); font-size: 0.9rem; line-height: 1.55; margin-bottom: 1.5rem; }
+
+    nav { display: flex; flex-direction: column; gap: 0.7rem; }
+
+    .menu {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.75rem;
+      min-height: 64px;
+      padding: 0.85rem 1.3rem;
+      touch-action: manipulation;
+      border-radius: 1.1rem;
+      background: rgba(255, 255, 255, 0.72);
+      border: 1px solid rgba(255, 255, 255, 0.85);
+      backdrop-filter: blur(10px);
+      box-shadow: 0 12px 30px rgba(28, 36, 48, 0.07);
+      color: inherit;
+      text-decoration: none;
+      font-variant-numeric: tabular-nums;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    @media (hover: hover) { .menu:hover { transform: translateY(-2px); box-shadow: 0 16px 34px rgba(28, 36, 48, 0.1); } }
+    .menu:active { transform: scale(0.98); }
+
+    .name { font-size: 1rem; font-weight: 600; }
+    .desc { display: block; margin-top: 0.2rem; font-size: 0.78rem; color: var(--muted); font-family: "Fraunces", serif; }
+
+    .desc.ko { font-family: inherit; }
+
+    .stat { text-align: right; flex-shrink: 0; font-size: 0.8rem; color: var(--muted); }
+    .stat b { display: block; font-size: 0.72rem; font-weight: 500; color: var(--accent); margin-top: 0.15rem; }
+    .stat b.warn { color: var(--warn); }
+
+    .menu.all { background: var(--accent); border-color: var(--accent); color: #fff; }
+    .menu.all .stat, .menu.all .desc { color: rgba(255, 255, 255, 0.82); }
+    .menu.all .stat b { color: #fff; }
+
+    .menu.confused { border-color: rgba(180, 83, 31, 0.35); margin-bottom: 0.6rem; }
+    .menu.confused .name { color: var(--warn); }
+
+    .section { margin: 0.9rem 0 0.1rem; font-size: 0.72rem; font-weight: 600; letter-spacing: 0.05em; color: var(--muted); }
+
+    .reset {
+      display: block;
+      margin: 2rem auto 0;
+      font: inherit;
+      font-size: 0.8rem;
+      color: var(--muted);
+      background: none;
+      border: 0;
+      min-height: 44px;
+      padding: 0 1rem;
+      text-decoration: underline;
+      cursor: pointer;
+    }
+
+    .status { color: var(--muted); font-size: 0.95rem; padding: 2rem 0; text-align: center; }
+  </style>
+</head>
+<body>
+  <main>
+    <a class="back" href="../">← english study</a>
+    <h1>전치사 연습</h1>
+    <p class="sub">한국어를 보고 영어 표현을 떠올린 다음, 카드를 눌러 확인하세요.</p>
+    <nav id="list"><p class="status">불러오는 중…</p></nav>
+    <button type="button" class="reset" id="reset" hidden>학습 기록 초기화</button>
+  </main>
+
+  <script>
+    const MARKS_KEY = "prep-marks";
+    const list = document.getElementById("list");
+    const resetBtn = document.getElementById("reset");
+
+    function readMarks() {
+      try { return JSON.parse(localStorage.getItem(MARKS_KEY)) || {}; } catch (e) { return {}; }
+    }
+
+    function stat(cards, marks) {
+      let known = 0, confused = 0;
+      for (const c of cards) {
+        if (marks[c.id] === "known") known++;
+        else if (marks[c.id] === "confused") confused++;
+      }
+      const bits = [];
+      if (known) bits.push(`<b>알아요 ${known}</b>`);
+      if (confused) bits.push(`<b class="warn">헷갈려요 ${confused}</b>`);
+      return `<span class="stat">${cards.length}개${bits.join("")}</span>`;
+    }
+
+    async function load() {
+      try {
+        const res = await fetch("../prepositions.json", { cache: "no-store" });
+        if (!res.ok) throw new Error(res.statusText);
+        const data = await res.json();
+        const cards = data.cards || [];
+        const groups = data.groups || [];
+        const marks = readMarks();
+        const confused = cards.filter((c) => marks[c.id] === "confused");
+
+        let html = "";
+        if (confused.length) {
+          html += `<a class="menu confused" href="./study.html?g=confused"><span><span class="name">헷갈리는 것만</span><span class="desc ko">다시 보면 좋은 표현</span></span><span class="stat">${confused.length}개</span></a>`;
+        }
+        html += `<a class="menu all" href="./study.html?g=all"><span><span class="name">전체</span><span class="desc ko">모든 카드</span></span>${stat(cards, marks)}</a>`;
+        html += `<p class="section">유형별</p>`;
+        for (const g of groups) {
+          const gc = cards.filter((c) => c.group === g.id);
+          if (!gc.length) continue;
+          html += `<a class="menu" href="./study.html?g=${g.id}"><span><span class="name">${g.label}</span><span class="desc">${g.desc || ""}</span></span>${stat(gc, marks)}</a>`;
+        }
+        list.innerHTML = html;
+        resetBtn.hidden = !Object.keys(marks).length;
+      } catch (err) {
+        list.innerHTML = '<p class="status">카드를 불러오지 못했어요.<br>GitHub Pages에서 열어 주세요.</p>';
+        console.error(err);
+      }
+    }
+
+    resetBtn.addEventListener("click", () => {
+      if (!confirm("알아요·헷갈려요 기록과 진행 위치를 모두 지울까요?")) return;
+      try {
+        Object.keys(localStorage).filter((k) => k.startsWith("prep-")).forEach((k) => localStorage.removeItem(k));
+      } catch (e) {}
+      load();
+    });
+
+    window.addEventListener("pageshow", (e) => { if (e.persisted) load(); });
+    load();
+  </script>
+</body>
+</html>

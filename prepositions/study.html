@@ -1,0 +1,685 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#eef3f0" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="english study" />
+  <title>전치사 연습 · english study</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&family=Sora:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --ink: #1c2430;
+      --muted: #5a6778;
+      --line: rgba(28, 36, 48, 0.1);
+      --paper: #f3f6f4;
+      --wash: #d9e6e1;
+      --accent: #0f6e5c;
+      --accent-soft: rgba(15, 110, 92, 0.12);
+      --warn: #b4531f;
+      --warn-soft: rgba(180, 83, 31, 0.12);
+      --skeleton: #d2ddd8;
+      --safe-top: env(safe-area-inset-top, 0px);
+      --safe-bottom: env(safe-area-inset-bottom, 0px);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    [hidden] { display: none !important; }
+
+    html, body {
+      height: 100%;
+      overflow: hidden;
+      overscroll-behavior: none;
+      font-family: "Sora", system-ui, -apple-system, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+      color: var(--ink);
+      -webkit-tap-highlight-color: transparent;
+      -webkit-text-size-adjust: 100%;
+      background:
+        radial-gradient(120% 80% at 10% -10%, #e7f1ec 0%, transparent 55%),
+        radial-gradient(90% 70% at 100% 0%, #dce8f2 0%, transparent 50%),
+        linear-gradient(165deg, #eef3f0 0%, var(--paper) 48%, var(--wash) 100%);
+    }
+
+    body { display: flex; flex-direction: column; height: 100dvh; }
+    button, a { touch-action: manipulation; }
+
+    /* ---------- top ---------- */
+    header {
+      flex: 0 0 auto;
+      padding: calc(0.5rem + var(--safe-top)) 0.75rem 0.25rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .back {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      padding: 0 0.5rem;
+      margin-left: -0.25rem;
+      font-family: "Fraunces", system-ui, sans-serif;
+      font-weight: 650;
+      font-size: 1rem;
+      letter-spacing: -0.02em;
+      color: inherit;
+      text-decoration: none;
+      white-space: nowrap;
+      border-radius: 0.75rem;
+    }
+
+    .back:active { background: var(--accent-soft); }
+
+    .shuffle {
+      font: inherit;
+      font-size: 0.8rem;
+      font-weight: 600;
+      min-height: 40px;
+      padding: 0 0.95rem;
+      border-radius: 999px;
+      border: 1px solid var(--line);
+      background: rgba(255, 255, 255, 0.65);
+      color: var(--muted);
+      cursor: pointer;
+    }
+
+    .shuffle[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #fff; }
+
+    .progress {
+      flex: 0 0 auto;
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      padding: 0.35rem 1.25rem 0.5rem;
+    }
+
+    .bar { flex: 1; height: 4px; border-radius: 999px; background: var(--line); overflow: hidden; }
+    .bar > span { display: block; height: 100%; width: 0; background: var(--accent); border-radius: inherit; transition: width 0.3s ease; }
+
+    .counter {
+      font-size: 0.78rem;
+      color: var(--muted);
+      font-weight: 500;
+      font-variant-numeric: tabular-nums;
+      min-width: 3.2rem;
+      text-align: right;
+    }
+
+    /* ---------- card ---------- */
+    main { flex: 1; min-height: 0; display: flex; padding: 0.25rem 1rem 0.75rem; }
+
+    .deck { width: 100%; max-width: 480px; margin: 0 auto; display: flex; min-height: 0; }
+
+    .card {
+      position: relative;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      padding: 1.25rem 1.35rem 1.5rem;
+      border-radius: 1.5rem;
+      background: rgba(255, 255, 255, 0.78);
+      border: 1px solid rgba(255, 255, 255, 0.9);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      box-shadow: 0 18px 40px rgba(28, 36, 48, 0.08);
+      overflow-y: auto;
+      overscroll-behavior: contain;
+      -webkit-overflow-scrolling: touch;
+      touch-action: pan-y;
+      transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.28s ease;
+      user-select: none;
+      -webkit-user-select: none;
+      -webkit-touch-callout: none;
+      outline: none;
+      cursor: pointer;
+    }
+
+    .card.dragging { transition: none; }
+    .card.exit-left { transform: translateX(-28%) rotate(-3deg); opacity: 0; }
+    .card.exit-right { transform: translateX(28%) rotate(3deg); opacity: 0; }
+    .card.enter { animation: enter-card 0.38s cubic-bezier(0.22, 1, 0.36, 1) both; }
+
+    @keyframes enter-card {
+      from { opacity: 0; transform: translateY(18px) scale(0.98); }
+      to { opacity: 1; transform: none; }
+    }
+
+    .chips { display: flex; justify-content: space-between; align-items: center; gap: 0.5rem; }
+
+    .chip {
+      font-size: 0.7rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 0.25rem 0.6rem;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .chip.mark-known { color: var(--accent); background: var(--accent-soft); }
+    .chip.mark-confused { color: var(--warn); background: var(--warn-soft); }
+
+    .face {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      gap: 1.6rem;
+      padding: 1.5rem 0 0.5rem;
+    }
+
+    .ko {
+      font-size: clamp(1.35rem, 6vw, 1.75rem);
+      font-weight: 600;
+      line-height: 1.45;
+      letter-spacing: -0.01em;
+      word-break: keep-all;
+      overflow-wrap: anywhere;
+    }
+
+    .answer { width: 100%; display: flex; flex-direction: column; align-items: center; gap: 1rem; }
+
+    .placeholder {
+      width: 70%;
+      height: 2.6rem;
+      border-radius: 0.75rem;
+      background: var(--skeleton);
+      opacity: 0.55;
+    }
+
+    .en {
+      font-family: "Fraunces", system-ui, -apple-system, serif;
+      font-weight: 500;
+      font-size: clamp(1.45rem, 6.6vw, 1.95rem);
+      line-height: 1.35;
+      letter-spacing: -0.015em;
+      overflow-wrap: anywhere;
+      animation: reveal 0.35s cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+
+    mark.p {
+      background: none;
+      color: var(--accent);
+      font-weight: 650;
+      text-decoration: underline;
+      text-decoration-thickness: 3px;
+      text-underline-offset: 0.18em;
+      text-decoration-color: rgba(15, 110, 92, 0.35);
+    }
+
+    .note {
+      max-width: 34ch;
+      font-size: 0.9rem;
+      line-height: 1.6;
+      color: var(--muted);
+      word-break: keep-all;
+      animation: reveal 0.35s 0.05s cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+
+    .siblings {
+      width: 100%;
+      margin-top: 0.25rem;
+      padding-top: 0.9rem;
+      border-top: 1px solid var(--line);
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+      text-align: left;
+      animation: reveal 0.35s 0.1s cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+
+    .siblings .lbl { font-size: 0.68rem; font-weight: 600; letter-spacing: 0.05em; color: var(--muted); margin-bottom: 0.15rem; }
+    .siblings div { font-size: 0.88rem; line-height: 1.45; color: var(--muted); }
+    .siblings div span { font-family: "Fraunces", serif; color: var(--ink); }
+    .siblings mark.p { text-decoration-thickness: 2px; }
+
+    @keyframes reveal {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: none; }
+    }
+
+    .status, .finish {
+      align-self: center;
+      width: 100%;
+      text-align: center;
+      padding: 2rem 1.5rem;
+    }
+
+    .status { color: var(--muted); line-height: 1.6; }
+
+    .finish h2 { font-family: "Fraunces", system-ui, sans-serif; font-size: 1.6rem; letter-spacing: -0.02em; margin-bottom: 0.5rem; }
+    .finish p { color: var(--muted); margin-bottom: 1.5rem; line-height: 1.6; }
+    .finish .row { display: flex; flex-direction: column; gap: 0.6rem; }
+
+    /* ---------- bottom ---------- */
+    .controls {
+      flex: 0 0 auto;
+      display: flex;
+      gap: 0.6rem;
+      width: 100%;
+      max-width: 512px;
+      margin: 0 auto;
+      padding: 0 1rem calc(0.75rem + var(--safe-bottom));
+    }
+
+    .controls button, .finish button, .finish a {
+      font: inherit;
+      min-height: 56px;
+      border-radius: 1.1rem;
+      border: 1px solid var(--line);
+      cursor: pointer;
+    }
+
+    .nav-btn { flex: 0 0 52px; background: rgba(255, 255, 255, 0.75); color: var(--ink); font-size: 1.3rem !important; }
+    .nav-btn:disabled { opacity: 0.35; cursor: default; }
+
+    .primary {
+      flex: 1;
+      background: var(--accent);
+      border-color: var(--accent) !important;
+      color: #fff;
+      font-weight: 600;
+      font-size: 1rem;
+      padding: 0 1rem;
+    }
+
+    .judge { flex: 1; font-weight: 600; font-size: 0.95rem; background: rgba(255, 255, 255, 0.8); }
+    .judge.confused { color: var(--warn); }
+    .judge.known { color: var(--accent); }
+    .judge.confused[aria-pressed="true"] { background: var(--warn); border-color: var(--warn); color: #fff; }
+    .judge.known[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #fff; }
+
+    .controls button:active:not(:disabled), .finish button:active, .finish a:active { transform: scale(0.97); }
+
+    .finish a {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(255, 255, 255, 0.75);
+      color: var(--ink);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .finish .warn-btn { color: var(--warn); }
+
+    .tip { text-align: center; font-size: 0.72rem; color: var(--muted); padding-bottom: 0.4rem; }
+    .tip .keys { display: none; }
+    @media (hover: hover) and (pointer: fine) {
+      .tip .touch { display: none; }
+      .tip .keys { display: inline; }
+    }
+    kbd { font: inherit; font-size: 0.68rem; padding: 0.05rem 0.35rem; border: 1px solid var(--line); border-radius: 0.3rem; background: rgba(255,255,255,0.7); }
+  </style>
+</head>
+<body>
+  <header>
+    <a class="back" href="./" id="back">← 전치사 연습</a>
+    <button type="button" class="shuffle" id="shuffleBtn" aria-pressed="false">섞기</button>
+  </header>
+
+  <div class="progress">
+    <div class="bar"><span id="bar"></span></div>
+    <div class="counter" id="counter">– / –</div>
+  </div>
+
+  <main><div class="deck" id="deck"><p class="status">불러오는 중…</p></div></main>
+
+  <p class="tip" id="tip">
+    <span class="touch">카드를 탭해서 뒤집고, 좌우로 밀어 넘겨요</span>
+    <span class="keys"><kbd>Space</kbd> 뒤집기 · <kbd>←</kbd><kbd>→</kbd> 이동 · <kbd>1</kbd> 헷갈려요 · <kbd>2</kbd> 알아요</span>
+  </p>
+  <div class="controls" id="controls">
+    <button type="button" class="nav-btn" id="prevBtn" aria-label="이전 카드">‹</button>
+    <button type="button" class="primary" id="flipBtn">영어 보기</button>
+    <button type="button" class="judge confused" id="confusedBtn" aria-pressed="false" hidden>헷갈려요</button>
+    <button type="button" class="judge known" id="knownBtn" aria-pressed="false" hidden>알아요</button>
+    <button type="button" class="nav-btn" id="nextBtn" aria-label="다음 카드">›</button>
+  </div>
+
+  <script>
+    // Korean on the front; tap to show the English chunk with its preposition highlighted.
+    // After flipping, mark the card 알아요 / 헷갈려요 (saved in localStorage) and move on.
+    // Progress (order + position) is saved per deck, so leaving and coming back resumes.
+
+    const MARKS_KEY = "prep-marks";
+    const SHUFFLE_KEY = "prep-shuffle";
+    const GROUP = new URLSearchParams(location.search).get("g") || "all";
+    const POS_KEY = "prep-pos-" + GROUP;
+
+    let all = [];          // every card in the file
+    let groups = {};       // id -> label
+    let deck = [];         // cards in this deck, in study order
+    let index = 0;
+    let flipped = false;
+    let finished = false;
+    let shuffle = false;
+    let marks = {};
+
+    const $ = (id) => document.getElementById(id);
+    const deckEl = $("deck"), counter = $("counter"), bar = $("bar");
+    const prevBtn = $("prevBtn"), nextBtn = $("nextBtn"), flipBtn = $("flipBtn");
+    const confusedBtn = $("confusedBtn"), knownBtn = $("knownBtn");
+    const controls = $("controls"), tip = $("tip"), shuffleBtn = $("shuffleBtn");
+
+    /* ---------- storage ---------- */
+    const store = {
+      get(k, fallback) { try { const v = localStorage.getItem(k); return v == null ? fallback : JSON.parse(v); } catch (e) { return fallback; } },
+      set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} },
+    };
+
+    function savePos() {
+      store.set(POS_KEY, { order: deck.map((c) => c.id), index, shuffle });
+    }
+
+    /* ---------- helpers ---------- */
+    function escapeHtml(str) {
+      return String(str).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+    }
+
+    // "An answer [to] the question" -> highlighted preposition
+    function enHtml(en) {
+      return escapeHtml(en).replace(/\[([^\]]+)\]/g, '<mark class="p">$1</mark>');
+    }
+
+    function shuffled(arr) {
+      const a = arr.slice();
+      for (let i = a.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [a[i], a[j]] = [a[j], a[i]];
+      }
+      return a;
+    }
+
+    const current = () => deck[index];
+
+    /* ---------- load ---------- */
+    function pickCards() {
+      if (GROUP === "all") return all.slice();
+      if (GROUP === "confused") return all.filter((c) => marks[c.id] === "confused");
+      return all.filter((c) => c.group === GROUP);
+    }
+
+    async function load() {
+      marks = store.get(MARKS_KEY, {});
+      shuffle = Boolean(store.get(SHUFFLE_KEY, false));
+      shuffleBtn.setAttribute("aria-pressed", String(shuffle));
+      try {
+        const res = await fetch("../prepositions.json", { cache: "no-store" });
+        if (!res.ok) throw new Error(res.statusText);
+        const data = await res.json();
+        all = (data.cards || []).filter((c) => c.ko && c.en);
+        for (const g of data.groups || []) groups[g.id] = g.label;
+      } catch (err) {
+        showStatus("카드를 불러오지 못했어요.<br>GitHub Pages에서 열어 주세요.");
+        console.error(err);
+        return;
+      }
+
+      $("back").textContent = "← " + (GROUP === "confused" ? "헷갈리는 것만" : GROUP === "all" ? "전체" : (groups[GROUP] || "전치사 연습"));
+
+      const cards = pickCards();
+      if (!cards.length) {
+        showStatus(GROUP === "confused" ? "헷갈리는 표현이 없어요 👍" : "카드가 없어요.");
+        return;
+      }
+
+      // Resume the saved order if it still covers exactly the same cards.
+      const saved = store.get(POS_KEY, null);
+      const byId = new Map(cards.map((c) => [c.id, c]));
+      if (saved && Array.isArray(saved.order) && saved.order.length === cards.length &&
+          saved.order.every((id) => byId.has(id)) && Boolean(saved.shuffle) === shuffle) {
+        deck = saved.order.map((id) => byId.get(id));
+        index = Math.min(Math.max(0, saved.index | 0), deck.length - 1);
+      } else {
+        deck = shuffle ? shuffled(cards) : cards;
+        index = 0;
+      }
+      savePos();
+      render({ animate: true });
+    }
+
+    function showStatus(html) {
+      deckEl.innerHTML = `<p class="status">${html}</p>`;
+      controls.hidden = true;
+      tip.hidden = true;
+      counter.textContent = "– / –";
+    }
+
+    /* ---------- render ---------- */
+    function siblingsHtml(c) {
+      if (!c.set) return "";
+      const sibs = all.filter((s) => s.set === c.set);
+      if (sibs.length < 2) return "";
+      return `<div class="siblings"><div class="lbl">같이 비교하기</div>${sibs.map((s) =>
+        `<div>${s.id === c.id ? "▸ " : ""}<span lang="en">${enHtml(s.en)}</span> · ${escapeHtml(s.ko)}</div>`).join("")}</div>`;
+    }
+
+    function markChip(c) {
+      const m = marks[c.id];
+      if (m === "known") return '<span class="chip mark-known">알아요</span>';
+      if (m === "confused") return '<span class="chip mark-confused">헷갈려요</span>';
+      return "";
+    }
+
+    function cardInner(c) {
+      const chip = (groups[c.group] || "") + (c.set ? ` · ${c.set}` : "");
+      const answer = flipped
+        ? `<p class="en" lang="en">${enHtml(c.en)}</p>
+           ${c.note ? `<p class="note">${escapeHtml(c.note)}</p>` : ""}
+           ${siblingsHtml(c)}`
+        : `<div class="placeholder" aria-hidden="true"></div>`;
+      return `
+        <div class="chips"><span class="chip">${escapeHtml(chip)}</span>${markChip(c)}</div>
+        <div class="face">
+          <p class="ko">${escapeHtml(c.ko)}</p>
+          <div class="answer">${answer}</div>
+        </div>`;
+    }
+
+    function render({ animate = false, exitDir = null } = {}) {
+      finished = false;
+      controls.hidden = false;
+      tip.hidden = false;
+      const build = () => {
+        deckEl.innerHTML = `<article class="card ${animate ? "enter" : ""}" id="card" aria-live="polite">${cardInner(current())}</article>`;
+        bindCard($("card"));
+        syncControls();
+      };
+      const old = $("card");
+      if (exitDir && old) {
+        old.classList.add(exitDir === "left" ? "exit-left" : "exit-right");
+        setTimeout(build, 200);
+        return;
+      }
+      build();
+    }
+
+    // Re-draw the card contents in place (flip / mark) without the enter animation.
+    function refresh() {
+      const card = $("card");
+      if (!card) return;
+      card.innerHTML = cardInner(current());
+      syncControls();
+    }
+
+    function syncControls() {
+      const c = current();
+      counter.textContent = `${index + 1} / ${deck.length}`;
+      bar.style.width = `${((index + (flipped ? 1 : 0)) / deck.length) * 100}%`;
+      prevBtn.disabled = index === 0;
+      flipBtn.hidden = flipped;
+      confusedBtn.hidden = knownBtn.hidden = !flipped;
+      confusedBtn.setAttribute("aria-pressed", String(marks[c.id] === "confused"));
+      knownBtn.setAttribute("aria-pressed", String(marks[c.id] === "known"));
+    }
+
+    function renderFinish() {
+      finished = true;
+      controls.hidden = true;
+      tip.hidden = true;
+      counter.textContent = `${deck.length} / ${deck.length}`;
+      bar.style.width = "100%";
+      store.set(POS_KEY, null);
+      const known = deck.filter((c) => marks[c.id] === "known").length;
+      const confused = all.filter((c) => marks[c.id] === "confused").length;
+      deckEl.innerHTML = `
+        <div class="finish card enter">
+          <h2>다 봤어요 🎉</h2>
+          <p>${deck.length}개 중 알아요 ${known}개<br>헷갈리는 표현은 전체에서 ${confused}개예요.</p>
+          <div class="row">
+            <button type="button" class="primary" id="restartBtn">${shuffle ? "새로 섞어서 다시" : "처음부터 다시"}</button>
+            ${confused && GROUP !== "confused" ? `<a class="warn-btn" href="./study.html?g=confused">헷갈리는 것만 보기</a>` : ""}
+            <a href="./">목록으로</a>
+          </div>
+        </div>`;
+      $("restartBtn").addEventListener("click", () => {
+        if (GROUP === "confused") { location.reload(); return; }
+        const cards = pickCards();
+        deck = shuffle ? shuffled(cards) : cards;
+        index = 0;
+        flipped = false;
+        savePos();
+        render({ animate: true });
+      });
+    }
+
+    /* ---------- actions ---------- */
+    function flip(to = !flipped) {
+      if (finished || flipped === to) return;
+      flipped = to;
+      refresh();
+    }
+
+    function go(delta) {
+      if (finished) return;
+      const next = index + delta;
+      if (next < 0) return bounce();
+      if (next >= deck.length) return renderFinish();
+      index = next;
+      flipped = false;
+      savePos();
+      render({ animate: true, exitDir: delta > 0 ? "left" : "right" });
+    }
+
+    function mark(value) {
+      if (finished || !flipped) return;
+      marks = store.get(MARKS_KEY, {});
+      marks[current().id] = value;
+      store.set(MARKS_KEY, marks);
+      refresh();
+      setTimeout(() => go(1), 180);
+    }
+
+    function bounce() {
+      const card = $("card");
+      if (card) { card.classList.remove("dragging"); card.style.transform = ""; }
+    }
+
+    function toggleShuffle() {
+      if (!deck.length || finished) return;
+      shuffle = !shuffle;
+      store.set(SHUFFLE_KEY, shuffle);
+      shuffleBtn.setAttribute("aria-pressed", String(shuffle));
+      const cur = current();
+      if (shuffle) {
+        // Keep the card on screen first, shuffle the rest after it.
+        deck = [cur, ...shuffled(deck.filter((c) => c !== cur))];
+        index = 0;
+      } else {
+        const cards = pickCards();
+        deck = cards;
+        index = Math.max(0, cards.findIndex((c) => c.id === cur.id));
+      }
+      savePos();
+      syncControls();
+    }
+
+    flipBtn.addEventListener("click", () => flip(true));
+    confusedBtn.addEventListener("click", () => mark("confused"));
+    knownBtn.addEventListener("click", () => mark("known"));
+    prevBtn.addEventListener("click", () => go(-1));
+    nextBtn.addEventListener("click", () => go(1));
+    shuffleBtn.addEventListener("click", toggleShuffle);
+
+    document.addEventListener("keydown", (e) => {
+      if (finished || !deck.length || e.metaKey || e.ctrlKey || e.altKey) return;
+      if (e.key === " " || e.key === "Enter") {
+        e.preventDefault();
+        if (!flipped) flip(true); else go(1);
+      } else if (e.key === "ArrowLeft") {
+        go(-1);
+      } else if (e.key === "ArrowRight") {
+        go(1);
+      } else if (e.key === "ArrowUp" || e.key === "ArrowDown") {
+        e.preventDefault();
+        flip();
+      } else if (e.key === "1") {
+        mark("confused");
+      } else if (e.key === "2") {
+        mark("known");
+      }
+    });
+
+    /* ---------- gestures ---------- */
+    function bindCard(card) {
+      let startX = null, startY = null, axis = null, didSwipe = false;
+
+      card.addEventListener("click", () => {
+        if (didSwipe) { didSwipe = false; return; }
+        flip();
+      });
+
+      const down = (x, y) => { startX = x; startY = y; axis = null; didSwipe = false; };
+
+      const move = (x, y, e) => {
+        if (startX == null) return;
+        const dx = x - startX, dy = y - startY;
+        if (!axis && (Math.abs(dx) > 8 || Math.abs(dy) > 8)) {
+          axis = Math.abs(dx) > Math.abs(dy) ? "x" : "y";
+          if (axis === "x") card.classList.add("dragging");
+        }
+        if (axis !== "x") return;
+        if (e && e.cancelable) e.preventDefault();
+        didSwipe = true;
+        card.style.transform = `translateX(${dx}px) rotate(${dx * 0.03}deg)`;
+      };
+
+      const up = (x) => {
+        if (startX == null) return;
+        const dx = x - startX;
+        const wasX = axis === "x";
+        startX = null; axis = null;
+        card.classList.remove("dragging");
+        if (!wasX) return;
+        if (Math.abs(dx) >= 72) go(dx < 0 ? 1 : -1);
+        else card.style.transform = "";
+      };
+
+      card.addEventListener("touchstart", (e) => down(e.touches[0].clientX, e.touches[0].clientY), { passive: true });
+      card.addEventListener("touchmove", (e) => move(e.touches[0].clientX, e.touches[0].clientY, e), { passive: false });
+      card.addEventListener("touchend", (e) => up(e.changedTouches[0].clientX));
+      card.addEventListener("touchcancel", () => { startX = null; axis = null; bounce(); });
+
+      card.addEventListener("pointerdown", (e) => {
+        if (e.pointerType === "touch" || e.target.closest("button, a")) return;
+        down(e.clientX, e.clientY);
+        card.setPointerCapture(e.pointerId);
+      });
+      card.addEventListener("pointermove", (e) => { if (e.pointerType !== "touch") move(e.clientX, e.clientY); });
+      card.addEventListener("pointerup", (e) => { if (e.pointerType !== "touch") up(e.clientX); });
+    }
+
+    load();
+  </script>
+</body>
+</html>

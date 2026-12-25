@@ -122,3 +122,23 @@ articles/
 - `표현:` → `query`, 함께 온 `문장:` → `example_en`, `해석:` → `example_ko`
 - `meaning`·`nuance`·`memorization_tip`은 문장 맥락에 맞게 작성합니다.
 - `문장:`만 있는 항목 → `sentences.json`에 추가합니다. `문장:` → `en`, `해석:` → `ko`, `nuance`·`memorization_tip`은 문장 구조·표현에 맞게 작성합니다.
+
+## 전치사 연습 — `prepositions.json`
+
+한국어 표현을 보고 영어 덩어리(chunk)를 떠올리는 플래시카드입니다. 웹페이지 `전치사 연습`(`prepositions/`)이 이 파일을 읽습니다.
+
+- `groups`: 유형 목록 (`noun` 명사+전치사 · `adj` 형용사+전치사 · `verb` 동사+전치사 · `none` 전치사 없이 · `contrast` 전치사로 뜻이 바뀌는 표현)
+- `cards`: 카드 목록
+
+| 프로퍼티 | 설명 |
+|----------|------|
+| `id` | 고유 id (영문 소문자·숫자·하이픈). 학습 기록이 이 id로 저장되므로 바꾸지 않습니다. |
+| `group` | 위 `groups`의 id |
+| `set` | (`contrast`만) 같은 단어 묶음 이름. 예: `good` → good to / for / at / with |
+| `ko` | 카드 앞면 한국어 |
+| `en` | 카드 뒷면 영어. 강조할 전치사를 `[대괄호]`로 감쌉니다. 예: `An answer [to] the question` |
+| `note` | (선택) 짧은 설명 — 직역 함정, 다른 자연스러운 표현 등 |
+
+원칙: 단어+전치사 덩어리 중심, to·of·for 우선, 한국인이 직역으로 틀리기 쉬운 것 우선, 같은 단어라도 전치사가 다르면 카드를 나눕니다. 여러 표현이 자연스러우면 `note`에 함께 적습니다.
+
+학습 기록(알아요·헷갈려요, 진행 위치, 섞기)은 브라우저 `localStorage`의 `prep-` 키에 저장됩니다.
