@@ -188,6 +188,13 @@
       "nuance": "When you receive ~, before you look at ~, first review ~ — 시간 순서를 알려 주는 절이 두 개 앞에 오고 명령문 review가 핵심. the code snippet of the command executed = 실행된 명령의 코드 조각(executed가 뒤에서 command를 꾸밈).",
       "memorization_tip": "알림 받음 → (요약 보기 전에) → 먼저 명령과 출력 확인. 'summary보다 evidence 먼저'.",
       "asked_at": "2026-11-16"
+    },
+    {
+      "en": "Pro-employment incentives.",
+      "ko": "고용 친화적 인센티브.",
+      "nuance": "pro- = ~에 찬성하는/친화적인 (pro-growth, pro-business). 고용을 늘리도록 유도하는 정책적 장려책을 뜻하는 소제목.",
+      "memorization_tip": "pro(찬성) ↔ anti(반대). pro-employment = 고용 편.",
+      "asked_at": "2026-12-25"
     }
   ]
 }
